@@ -1,6 +1,6 @@
 ---
 import { type Role } from "@/lib/roles";
-import { createSkillsManager } from "@/lib/collections/skills";
+import { createSkillsManager, Manager as SkillsManager } from "@/lib/collections/skills";
 import OnePagerModule, { type Props as OnePagerProps } from "../OnePagerModule.astro";
 import { Icon } from "astro-icon/components";
 
@@ -24,6 +24,8 @@ const stack = (await createSkillsManager())
 	._restructure();
 
 const skills = limit ? stack.slice(0, limit) : stack;
+// Grouped so a reader hiring for one area finds it without reading the rest.
+const groups = SkillsManager.groupByArea(skills);
 ---
 
 <OnePagerModule {...props}>
@@ -39,7 +41,15 @@ const skills = limit ? stack.slice(0, limit) : stack;
 					))}
 				</ul>
 			) : (
-				<p class="text-[0.92rem]/[1.5] text-ink-2 sheet:text-[0.78rem]/[1.42]">{skills.map((skill) => skill.label).join(" · ")}</p>
+				<p class="text-[0.92rem]/[1.5] text-ink-2 sheet:text-[0.78rem]/[1.42]">
+					{groups.map(({ area, skills: inArea }) => (
+						<Fragment>
+							<span class="mr-3 inline-block">
+								<span class="font-semibold text-ink">{area.label}:</span> {inArea.map((skill) => skill.label).join(" · ")}
+							</span>{" "}
+						</Fragment>
+					))}
+				</p>
 			))
 	}
 </OnePagerModule>

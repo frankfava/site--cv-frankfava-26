@@ -131,6 +131,31 @@ export function skillFacet() {
 	};
 }
 
+/** An area chip, or the group of cards under that area's heading. */
+export function skillArea() {
+	return {
+		area: "",
+		init() {
+			this.area = this.$el.dataset.area;
+		},
+		toggle() {
+			store(this).toggleArea(this.area);
+		},
+		get shown() {
+			return store(this).areaHasShown(this.area);
+		},
+		get active() {
+			return store(this).isActive("area", this.area);
+		},
+		get pressed() {
+			return this.active ? "true" : "false";
+		},
+		get chipClass() {
+			return this.active ? "border-accent/40 bg-accent-soft text-accent" : "border-line bg-sunk text-ink-2 hover:text-ink";
+		},
+	};
+}
+
 /** One collapsible filter panel in the sidebar. */
 export function skillPanel() {
 	return {

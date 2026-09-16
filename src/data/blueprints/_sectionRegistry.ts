@@ -198,7 +198,7 @@ export const skills: BlueprintComponent = {
 	title: "The technologies behind the work",
 	mainMenuLabel: "Technical skills",
 	icon: "ph:brackets-curly",
-	description: "Search it, or filter by proficiency.",
+	description: "Grouped by area. Pick the one you're hiring for to see everything in it, or search.",
 	content: async () => import("@/components/blueprints/shared/TechnicalSkills.astro"),
 };
 

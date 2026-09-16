@@ -6,7 +6,7 @@ import { capabilityStore, capabilityPanel, capabilityRow, fitDial, CAPABILITY_ST
 import { careerStore, careerTimeline, careerYearLabel, careerDot, careerBar, careerDoughnut, careerArc, CAREER_STORE } from "./career";
 import { pickerStore, picker, pickerItem, PICKER_STORE } from "./picker";
 import { projectsStore, projectList, projectRow, projectSkill, PROJECTS_STORE } from "./projects";
-import { skillsStore, skillList, skillCard, skillFacet, skillPanel, SKILLS_STORE } from "./skills";
+import { skillsStore, skillList, skillCard, skillArea, skillFacet, skillPanel, SKILLS_STORE } from "./skills";
 
 export default (Alpine) => {
 	Alpine.data("themeToggle", themeToggle);
@@ -41,6 +41,7 @@ export default (Alpine) => {
 	Alpine.store(SKILLS_STORE, skillsStore());
 	Alpine.data("skillList", skillList);
 	Alpine.data("skillCard", skillCard);
+	Alpine.data("skillArea", skillArea);
 	Alpine.data("skillFacet", skillFacet);
 	Alpine.data("skillPanel", skillPanel);
 };

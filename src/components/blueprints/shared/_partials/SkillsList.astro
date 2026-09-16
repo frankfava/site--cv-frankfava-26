@@ -1,5 +1,5 @@
 ---
-/** Every technical skill, searchable and filterable by relevance, proficiency and keyword. */
+/** Every technical skill, grouped by area, searchable and filterable by area, relevance, proficiency and keyword. */
 
 import type { HTMLAttributes } from "astro/types";
 import { Icon } from "astro-icon/components";
@@ -33,7 +33,9 @@ const usedProficiencies = new Set(skills.map(({ proficiency }) => proficiency.ke
 const proficiencyOptions = SkillsManager.getProficiencies().filter(({ key }) => usedProficiencies.has(key));
 const keywordOptions = [...new Set(skills.flatMap(({ keywords }) => keywords))].sort((a, b) => a.localeCompare(b));
 
-const skillData = skills.map(({ id, label, keywords, proficiency, relevance, usedForCv }) => ({ id, label, keywords, proficiency, relevance, usedForCv }));
+const groups = SkillsManager.groupByArea(skills);
+
+const skillData = skills.map(({ id, label, area, keywords, proficiency, relevance, usedForCv }) => ({ id, label, area, keywords, proficiency, relevance, usedForCv }));
 
 const panels = [
 	{ key: "relevance", label: "Filter by relevance" },
@@ -112,6 +114,27 @@ const panels = [
 				class="mt-2 block w-full rounded-md border border-line bg-surface px-3 py-2 text-ink placeholder-ink-3 focus:border-ink-3 focus:ring-3 focus:ring-line focus:outline-none"
 			/>
 		</div>
+	</div>
+
+	<div class="flex flex-wrap items-center gap-2 text-sm">
+		<span class="mr-1 text-ink-3">Hiring for one area?</span>
+		{
+			groups.map(({ area, skills: inArea }) => (
+				<button
+					type="button"
+					x-data="skillArea"
+					data-area={area.key}
+					@click="toggle"
+					x-bind:class="chipClass"
+					x-bind:aria-pressed="pressed"
+					class="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border px-3 py-1 transition-colors"
+				>
+					<Icon name={area.icon} class="size-4" />
+					<span>{area.label}</span>
+					<span class="text-ink-3">({inArea.length})</span>
+				</button>
+			))
+		}
 	</div>
 
 	<div class="flex flex-col gap-6 xl:flex-row">
@@ -226,73 +249,86 @@ const panels = [
 		</div>
 
 		<div id="skill-display" class="@container/skills w-full xl:w-3/4" x-bind:class="scrollClass">
-			<div class="grid auto-rows-min gap-3 md:grid-cols-2 lg:pr-4 lg:pb-6 @min-[1475px]/skills:grid-cols-3">
+			<div class="grid gap-8 lg:pr-4 lg:pb-6">
 				{
-					skills.map(({ id, label, icon, proficiency, yrsExperience, relevance: tags, note, keywords, usedForCv }) => (
-						<div x-data="skillCard" data-id={id} x-show="shown" class="rounded-md border border-line bg-surface p-4 shadow-md lg:p-6">
-							<div class="grid gap-2">
-								<div class="flex w-full flex-wrap items-center gap-3">
-									{icon && (
-										<div class="flex size-12 items-center justify-center rounded-md border border-line bg-sunk">
-											<Icon name={icon} class="size-7" />
-										</div>
-									)}
-									<div class="grow">
-										<h3 class="text-lg font-semibold text-ink">{label}</h3>
-										{yrsExperience && (
-											<div class="text-sm text-ink-3">
-												{yrsExperience} year{yrsExperience === 1 ? "" : "s"} experience
+					groups.map(({ area, skills: inArea }) => (
+						<div x-data="skillArea" data-area={area.key} x-show="shown" class="grid gap-3">
+							<div class="grid gap-1 border-b border-line pb-2">
+								<h3 class="flex items-center gap-2 text-xl font-bold text-ink">
+									<Icon name={area.icon} class="size-6 text-accent" />
+									{area.label}
+								</h3>
+								<p class="text-ink-2">{area.intro}</p>
+							</div>
+							<div class="grid auto-rows-min gap-3 md:grid-cols-2 @min-[1475px]/skills:grid-cols-3">
+								{inArea.map(({ id, label, icon, proficiency, yrsExperience, relevance: tags, note, keywords, usedForCv }) => (
+									<div x-data="skillCard" data-id={id} x-show="shown" class="rounded-md border border-line bg-surface p-4 shadow-md lg:p-6">
+										<div class="grid gap-2">
+											<div class="flex w-full flex-wrap items-center gap-3">
+												{icon && (
+													<div class="flex size-12 items-center justify-center rounded-md border border-line bg-sunk">
+														<Icon name={icon} class="size-7" />
+													</div>
+												)}
+												<div class="grow">
+													<h4 class="text-lg font-semibold text-ink">{label}</h4>
+													{yrsExperience && (
+														<div class="text-sm text-ink-3">
+															{yrsExperience} year{yrsExperience === 1 ? "" : "s"} experience
+														</div>
+													)}
+												</div>
+												{proficiency && (
+													<span
+														x-data="skillFacet"
+														data-facet="proficiency"
+														data-value={proficiency.key}
+														@click="toggle"
+														class="cursor-pointer rounded-full border border-line bg-sunk px-3 py-1 text-xs font-semibold text-ink-2 capitalize"
+													>
+														{proficiency.label}
+													</span>
+												)}
 											</div>
-										)}
-									</div>
-									{proficiency && (
-										<span
-											x-data="skillFacet"
-											data-facet="proficiency"
-											data-value={proficiency.key}
-											@click="toggle"
-											class="cursor-pointer rounded-full border border-line bg-sunk px-3 py-1 text-xs font-semibold text-ink-2 capitalize"
-										>
-											{proficiency.label}
-										</span>
-									)}
-								</div>
 
-								{(!!keywords.length || !!tags.length || usedForCv) && (
-									<ul class="mt-2 flex flex-wrap gap-2 text-sm">
-										{tags.map(({ key, label: name }) => (
-											<li
-												x-data="skillFacet"
-												data-facet="relevance"
-												data-value={key}
-												@click="toggle"
-												x-bind:class="tagClass"
-												class="inline-block cursor-pointer rounded-xl border px-3 py-0.5"
-											>
-												{name}
-											</li>
-										))}
-										{keywords.map((keyword) => (
-											<li
-												x-data="skillFacet"
-												data-facet="keywords"
-												data-value={keyword}
-												@click="toggle"
-												x-bind:class="tagClass"
-												class="inline-block cursor-pointer rounded-xl border px-3 py-0.5"
-											>
-												{keyword}
-											</li>
-										))}
-										{usedForCv && <li class="inline-block rounded-xl border border-amber bg-amber/10 px-3 py-0.5 text-amber">Used for this CV</li>}
-									</ul>
-								)}
+											{(!!keywords.length || !!tags.length || usedForCv) && (
+												<ul class="mt-2 flex flex-wrap gap-2 text-sm">
+													{tags.map(({ key, label: name }) => (
+														<li
+															x-data="skillFacet"
+															data-facet="relevance"
+															data-value={key}
+															@click="toggle"
+															x-bind:class="tagClass"
+															class="inline-block cursor-pointer rounded-xl border px-3 py-0.5"
+														>
+															{name}
+														</li>
+													))}
+													{keywords.map((keyword) => (
+														<li
+															x-data="skillFacet"
+															data-facet="keywords"
+															data-value={keyword}
+															@click="toggle"
+															x-bind:class="tagClass"
+															class="inline-block cursor-pointer rounded-xl border px-3 py-0.5"
+														>
+															{keyword}
+														</li>
+													))}
+													{usedForCv && <li class="inline-block rounded-xl border border-amber bg-amber/10 px-3 py-0.5 text-amber">Used for this CV</li>}
+												</ul>
+											)}
 
-								{note && (
-									<div class="mt-3 border-t border-line pt-3">
-										<div class="text-sm text-ink-3">{note}</div>
+											{note && (
+												<div class="mt-3 border-t border-line pt-3">
+													<div class="text-sm text-ink-3">{note}</div>
+												</div>
+											)}
+										</div>
 									</div>
-								)}
+								))}
 							</div>
 						</div>
 					))

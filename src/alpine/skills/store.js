@@ -1,5 +1,5 @@
 /**
- * Search and four-axis filtering for the skills list.
+ * Search and five-axis filtering for the skills list.
  *
  * The state lives in a store because the cards, the chips and the filter panels
  * are separate components and a child cannot reach its parent's scope. The list
@@ -35,7 +35,7 @@ export function skillsStore() {
 		isFullscreen: false,
 		mobileFiltersOpen: false,
 		searchQuery: "",
-		filters: { proficiency: [], keywords: [], relevance: [], onlyForThisCV: false },
+		filters: { area: [], proficiency: [], keywords: [], relevance: [], onlyForThisCV: false },
 
 		load({ skills, proficiencies, filters, filterToggles, relevanceOptions }) {
 			Object.assign(this, { skills, proficiencies, relevanceOptions, allowedFilters: filters, filterToggles: { ...filterToggles } });
@@ -44,6 +44,7 @@ export function skillsStore() {
 
 		defaultFilters() {
 			return {
+				area: [],
 				proficiency: this.proficiencies.map((p) => p.key),
 				keywords: [],
 				relevance: this.relevanceOptions.slice(0, 1).map((r) => r.key),
@@ -98,6 +99,9 @@ export function skillsStore() {
 				const matchesRelevance = !this.filters.relevance.length || tags.some((t) => this.filters.relevance.includes(t));
 				if (!query && !matchesRelevance) return false;
 
+				const matchesArea = !this.filters.area.length || this.filters.area.includes(skill.area);
+				if (!matchesArea) return false;
+
 				const matchesProficiency = !this.filters.proficiency.length || this.filters.proficiency.includes(skill.proficiency.key);
 				const matchesKeywords = !this.filters.keywords.length || skill.keywords.some((keyword) => this.filters.keywords.includes(keyword));
 				const matchesQuery = !query || skill.label.toLowerCase().includes(query) || skill.keywords.some((keyword) => keyword.toLowerCase().includes(query));
@@ -106,6 +110,24 @@ export function skillsStore() {
 		},
 		get filteredSkillIds() {
 			return this.filteredSkills.map((skill) => skill.id);
+		},
+
+		areaHasShown(area) {
+			return this.filteredSkills.some((skill) => skill.area === area);
+		},
+		/**
+		 * Someone asking "what can he do in infrastructure" wants the whole
+		 * area, so picking one drops the relevance filter that hides most of it.
+		 * Picking it again puts the default view back.
+		 */
+		toggleArea(area) {
+			if (this.filters.area.length === 1 && this.filters.area[0] === area) {
+				this.filters = this.defaultFilters();
+				return;
+			}
+			this.filters.onlyForThisCV = false;
+			this.filters.area = [area];
+			this.filters.relevance = [];
 		},
 
 		isActive(facet, value) {
