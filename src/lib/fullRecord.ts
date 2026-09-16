@@ -2,17 +2,32 @@
 import { getCollection } from "astro:content";
 import { createWorkHistoryManager } from "@/lib/collections/workHistory";
 import type { _Card } from "@/types";
+import { SKILL_AREAS } from "@/data/skillAreas";
 
 export interface Destination extends _Card {}
 
 export async function destinations(): Promise<Destination[]> {
 	// This count sits on the card linking to the list, so it has to match what
 	// the list actually shows.
-	const [projects, certifications, work] = await Promise.all([getCollection("projects", ({ data }) => !data.draft && data.listed), getCollection("certifications"), createWorkHistoryManager()]);
+	const [projects, certifications, work, skills] = await Promise.all([
+		getCollection("projects", ({ data }) => !data.draft && data.listed),
+		getCollection("certifications"),
+		createWorkHistoryManager(),
+		getCollection("skills"),
+	]);
 
 	const careerStart = work.earliestStart();
 
 	return [
+		{
+			eyebrow: `${skills.length} skills · ${SKILL_AREAS.length} areas`,
+			title: "Skills",
+			titleIcon: "ph:brackets-curly",
+			body: "What I can do in each area, where I've done it, and where it stops.",
+			link: {
+				href: "/skills",
+			},
+		},
 		{
 			eyebrow: `${projects.length} projects`,
 			title: "Work",

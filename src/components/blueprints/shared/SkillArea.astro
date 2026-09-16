@@ -1,0 +1,91 @@
+---
+/**
+ * One skill area, in the order a recruiter asks about it: what I use, where
+ * I've used it, and where the depth stops.
+ */
+import { getCollection } from "astro:content";
+import { Icon } from "astro-icon/components";
+import ModuleWrapper, { type _ModuleWrapper, type _ModuleHeader } from "@/components/ui/modules/ModuleWrapper.astro";
+import Callout from "@/components/ui/display/Callout.astro";
+import { Manager as SkillsManager, getSkills } from "@/lib/collections/skills";
+import { skillArea, type SkillAreaKey } from "@/data/skillAreas";
+
+export interface Props extends _ModuleWrapper {
+	area: SkillAreaKey;
+}
+
+const { area: key, ...props } = Astro.props;
+
+const area = skillArea(key);
+if (!area) throw new Error(`Unknown skill area "${key}"`);
+
+// Current stack first, then the longest-held, so the names an ad is likely to
+// ask for lead the row.
+const skills = new SkillsManager(await getSkills())
+	.filter((skill) => skill.data.area === key)
+	.sort("yrsExperience", false)
+	.sort("relevance", true)
+	._restructure();
+
+const projects = await getCollection("projects", ({ data }) => !data.draft && data.listed);
+const proof = (area.proof ?? []).flatMap(({ project: id, line }) => {
+	const project = projects.find((p) => p.id === id);
+	if (!project) throw new Error(`Skill area "${key}" cites unknown project "${id}"`);
+	return [{ title: project.data.title, role: project.data.role, href: project.body ? `/projects/${id}` : "/work#projects", line }];
+});
+
+const header: _ModuleHeader = {
+	...props.header,
+	title: props.header?.title || area.label,
+};
+---
+
+<ModuleWrapper {...{ ...props, header }}>
+	<div class="grid gap-6">
+		<div class="grid gap-2">
+			<h3 class="eyebrow text-ink-3">What I use</h3>
+			<ul class="flex flex-wrap gap-2 text-sm">
+				{
+					skills.map(({ label, icon, yrsExperience, relevance }) => (
+						<li
+							class:list={[
+								"inline-flex items-center gap-1.5 rounded border px-2 py-1",
+								relevance.some((r) => r.key === "peripheral") ? "border-line bg-surface text-ink-3" : "border-line bg-sunk text-ink-2",
+							]}
+						>
+							{icon && <Icon name={icon} class="size-4" />}
+							<span class="font-semibold text-ink">{label}</span>
+							{yrsExperience && <span class="text-ink-3">{yrsExperience}y</span>}
+						</li>
+					))
+				}
+			</ul>
+		</div>
+
+		{
+			!!proof.length && (
+				<div class="grid gap-2">
+					<h3 class="eyebrow text-ink-3">Where I've done it</h3>
+					<ul class="grid gap-2">
+						{proof.map(({ title, role, href, line }) => (
+							<li class="rounded-md border border-line bg-surface p-3">
+								<a href={href} class="font-semibold text-accent hover:underline">
+									{title}
+								</a>
+								{role && <span class="text-sm text-ink-3"> · {role}</span>}
+								<p class="mt-1 text-ink-2">{line}</p>
+							</li>
+						))}
+					</ul>
+				</div>
+			)
+		}
+
+		{area.limits && <Callout title="Where it stops">{area.limits}</Callout>}
+
+		<a href={`?area=${key}#skills`} class="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
+			<Icon name={area.icon} class="size-4" />
+			All {skills.length} in the full list
+		</a>
+	</div>
+</ModuleWrapper>

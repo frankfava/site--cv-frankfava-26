@@ -40,6 +40,10 @@ export function skillsStore() {
 		load({ skills, proficiencies, filters, filterToggles, relevanceOptions }) {
 			Object.assign(this, { skills, proficiencies, relevanceOptions, allowedFilters: filters, filterToggles: { ...filterToggles } });
 			this.filters = this.defaultFilters();
+
+			// A section's "all in the full list" link lands here with its area.
+			const area = new URLSearchParams(window.location.search).get("area");
+			if (area && this.skills.some((skill) => skill.area === area)) this.toggleArea(area);
 		},
 
 		defaultFilters() {

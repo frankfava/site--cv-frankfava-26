@@ -1,6 +1,8 @@
 import { type BlueprintComponentSchema, type BlueprintComponent } from "@/lib/blueprints";
 import { careerYears, roleCount } from "@/lib/spans";
 import { inWords } from "@/utils/number";
+import { withPropsAsync } from "@/utils/component";
+import { SKILL_AREAS, type SkillAreaKey } from "@/data/skillAreas";
 
 export const capability: BlueprintComponent = {
 	id: "capability",
@@ -192,11 +194,30 @@ export const projects: BlueprintComponent = {
 	content: async () => import("@/components/blueprints/shared/Projects.astro"),
 };
 
+/**
+ * One section per skill area, keyed by the area, so `/skills#infrastructure`
+ * can be sent on its own.
+ */
+export const skillAreas = Object.fromEntries(
+	SKILL_AREAS.map((area): [SkillAreaKey, BlueprintComponent] => [
+		area.key,
+		{
+			id: area.key,
+			eyebrow: "Skills",
+			title: area.label,
+			mainMenuLabel: area.label,
+			icon: area.icon,
+			description: area.intro,
+			content: withPropsAsync(() => import("@/components/blueprints/shared/SkillArea.astro"), { area: area.key }),
+		},
+	]),
+) as Record<SkillAreaKey, BlueprintComponent>;
+
 export const skills: BlueprintComponent = {
 	id: "skills",
-	eyebrow: "What I build with",
-	title: "The technologies behind the work",
-	mainMenuLabel: "Technical skills",
+	eyebrow: "Everything",
+	title: "Every skill in one list",
+	mainMenuLabel: "Full list",
 	icon: "ph:brackets-curly",
 	description: "Grouped by area. Pick the one you're hiring for to see everything in it, or search.",
 	content: async () => import("@/components/blueprints/shared/TechnicalSkills.astro"),

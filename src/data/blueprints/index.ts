@@ -44,6 +44,19 @@ export const work = buildBlueprintEntry({
 	blueprint: {
 		projects: sections.projects,
 		references: sections.references,
+		fullRecord: sections.fullRecord,
+	} as const satisfies BlueprintComponentSchema,
+	config: {
+		search: { index: "site" },
+	},
+});
+
+export const skills = buildBlueprintEntry({
+	slug: "skills",
+	title: "Skills",
+	description: "What I can do in each area, where I've done it, and where it stops.",
+	blueprint: {
+		...sections.skillAreas,
 		skills: sections.skills,
 		fullRecord: sections.fullRecord,
 	} as const satisfies BlueprintComponentSchema,
@@ -113,6 +126,7 @@ export const credentials = buildBlueprintEntry({
 
 export const blueprints: Record<string, BlueprintEntry> = {
 	home,
+	skills,
 	work,
 	ai,
 	experience,
