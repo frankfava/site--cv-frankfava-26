@@ -92,11 +92,14 @@ export class Manager extends CollectionManager<SkillId, Skills.Entry["data"], Sk
 		if (key === "relevance") {
 			// Composite score: active_stack=−100 (top), shipped=−10, peripheral=+1 (demoter).
 			// Sort ascending = best signal first.
-			const score = (tags: string[] = []) => {
+			// Tags arrive as option objects once `setData` has run, and as plain
+			// keys before it, so compare on the key either way.
+			const score = (tags: (string | Skills.RelevanceOption)[] = []) => {
+				const keys = tags.map((tag) => (typeof tag === "string" ? tag : tag.key));
 				let s = 0;
-				if (tags.includes("active_stack")) s -= 100;
-				if (tags.includes("shipped")) s -= 10;
-				if (tags.includes("peripheral")) s += 1;
+				if (keys.includes("active_stack")) s -= 100;
+				if (keys.includes("shipped")) s -= 10;
+				if (keys.includes("peripheral")) s += 1;
 				return s;
 			};
 			this.list = this.list.sort((a, b) => {
