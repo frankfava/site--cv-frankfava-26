@@ -27,6 +27,14 @@ const skills = new SkillsManager(await getSkills())
 	.sort("relevance", true)
 	._restructure();
 
+// The work itself leads; the tooling around it sits underneath as plain text,
+// so the two never read as the same weight.
+const isPeripheral = (skill: (typeof skills)[number]) => skill.relevance.some((r) => r.key === "peripheral");
+// An area that is all tooling has nothing to demote it beneath, so it leads.
+const split = skills.some((skill) => !isPeripheral(skill));
+const core = split ? skills.filter((skill) => !isPeripheral(skill)) : skills;
+const around = split ? skills.filter(isPeripheral) : [];
+
 const projects = await getCollection("projects", ({ data }) => !data.draft && data.listed);
 const proof = (area.proof ?? []).flatMap(({ project: id, line }) => {
 	const project = projects.find((p) => p.id === id);
@@ -42,33 +50,40 @@ const header: _ModuleHeader = {
 
 <ModuleWrapper {...{ ...props, header }}>
 	<div class="grid gap-6">
-		<div class="grid gap-2">
+		<div class="grid gap-3">
 			<h3 class="eyebrow text-ink-3">What I use</h3>
-			<ul class="flex flex-wrap gap-2 text-sm">
+			<ul class="flex flex-wrap gap-2">
 				{
-					skills.map(({ label, icon, yrsExperience, relevance }) => (
-						<li
-							class:list={[
-								"inline-flex items-center gap-1.5 rounded border px-2 py-1",
-								relevance.some((r) => r.key === "peripheral") ? "border-line bg-surface text-ink-3" : "border-line bg-sunk text-ink-2",
-							]}
-						>
-							{icon && <Icon name={icon} class="size-4" />}
-							<span class="font-semibold text-ink">{label}</span>
-							{yrsExperience && <span class="text-ink-3">{yrsExperience}y</span>}
+					core.map(({ label, icon, yrsExperience }) => (
+						<li class="inline-flex items-center gap-2 rounded-full border border-line bg-surface py-1 pr-3 pl-1.5 text-sm shadow-xs">
+							{icon && (
+								<span class="flex size-6 items-center justify-center rounded-full bg-sunk">
+									<Icon name={icon} class="size-3.5" />
+								</span>
+							)}
+							<span class="font-medium text-ink">{label}</span>
+							{yrsExperience && <span class="font-mono text-xs text-ink-3 tabular-nums">{yrsExperience}y</span>}
 						</li>
 					))
 				}
 			</ul>
+			{
+				!!around.length && (
+					<p class="text-sm text-ink-3">
+						<span class="mr-1.5 eyebrow">Around it</span>
+						{around.map(({ label }) => label).join(" · ")}
+					</p>
+				)
+			}
 		</div>
 
 		{
 			!!proof.length && (
 				<div class="grid gap-2">
 					<h3 class="eyebrow text-ink-3">Where I've done it</h3>
-					<ul class="grid gap-2">
+					<ul class="grid divide-y divide-line border-y border-line">
 						{proof.map(({ title, role, href, line }) => (
-							<li class="rounded-md border border-line bg-surface p-3">
+							<li class="py-3">
 								<a href={href} class="font-semibold text-accent hover:underline">
 									{title}
 								</a>
