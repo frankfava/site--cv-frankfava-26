@@ -1,6 +1,7 @@
 import { defineCollection, reference } from "astro:content";
 import { z } from "astro/zod";
 import { glob, file } from "astro/loaders";
+import { SKILL_AREA_KEYS } from "./data/skillAreas";
 
 /** Skills */
 const skills = defineCollection({
@@ -8,6 +9,7 @@ const skills = defineCollection({
 	schema: z.object({
 		featured: z.boolean().optional().default(false),
 		label: z.string(),
+		area: z.enum(SKILL_AREA_KEYS),
 		icon: z.string().optional(),
 		proficiency: z.enum(["beginner", "proficient", "senior", "expert"]),
 		yrsExperience: z.number().min(0).optional(),

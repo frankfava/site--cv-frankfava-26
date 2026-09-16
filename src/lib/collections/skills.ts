@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import type { SkillId, SkillKeyword } from "content:ids";
 import { CollectionManager } from "./collectionManager";
+import { SKILL_AREAS, type SkillArea } from "@/data/skillAreas";
 
 export namespace Skills {
 	export type Entry = {
@@ -133,6 +134,14 @@ export class Manager extends CollectionManager<SkillId, Skills.Entry["data"], Sk
 	/** Find By Keyword */
 	_findByKeyword(keyword: SkillKeyword): Skills.Collection {
 		return this.list.filter((skill) => skill.data.keywords.includes(keyword));
+	}
+
+	/**
+	 * Split a list into its areas, in the declared area order, keeping the
+	 * list's own order inside each. Areas with nothing in them are dropped.
+	 */
+	static groupByArea<T extends { area: string }>(skills: T[]): { area: SkillArea; skills: T[] }[] {
+		return SKILL_AREAS.map((area) => ({ area, skills: skills.filter((skill) => skill.area === area.key) })).filter((group) => group.skills.length);
 	}
 
 	/** Get proficiency data */

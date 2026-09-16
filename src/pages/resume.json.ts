@@ -2,6 +2,7 @@ import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { METADATA, ABOUT, SITE, SOCIALS } from "site:config";
 import { getTestimonials } from "@/lib/collections/testimonials";
+import { SKILL_AREAS } from "@/data/skillAreas";
 import { getTransferableSkills } from "@/lib/collections/transferableSkills";
 
 export const prerender = true;
@@ -73,7 +74,8 @@ export const GET: APIRoute = async () => {
 			...skills.map((skill) => ({
 				name: skill.data.label,
 				level: skill.data.proficiency,
-				keywords: skill.data.keywords ?? [],
+				// The area leads, so a reader filtering by it finds the skill.
+				keywords: [SKILL_AREAS.find((area) => area.key === skill.data.area)?.label, ...(skill.data.keywords ?? [])].filter((keyword) => !!keyword),
 			})),
 			// The non-technical half of the same claim. No `level`: these carry no
 			// proficiency, and the schema has no field for their summary.

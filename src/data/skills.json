@@ -2,6 +2,7 @@
 	{
 		"id": "JS",
 		"label": "JavaScript",
+		"area": "frontend",
 		"icon": "devicon:javascript",
 		"proficiency": "expert",
 		"yrsExperience": 20,
@@ -12,6 +13,7 @@
 	{
 		"id": "PHP",
 		"label": "PHP",
+		"area": "backend",
 		"icon": "devicon:php",
 		"proficiency": "expert",
 		"yrsExperience": 18,
@@ -22,6 +24,7 @@
 	{
 		"id": "PYTHON",
 		"label": "Python",
+		"area": "backend",
 		"icon": "devicon:python",
 		"proficiency": "proficient",
 		"yrsExperience": 4,
@@ -31,6 +34,7 @@
 	{
 		"id": "NODE",
 		"label": "Node.js",
+		"area": "backend",
 		"icon": "devicon:nodejs",
 		"proficiency": "senior",
 		"yrsExperience": 8,
@@ -41,6 +45,7 @@
 	{
 		"id": "GITHUB",
 		"label": "GitHub",
+		"area": "tooling",
 		"icon": "devicon:github",
 		"proficiency": "senior",
 		"yrsExperience": 11,
@@ -52,6 +57,7 @@
 	{
 		"id": "GIT",
 		"label": "Git",
+		"area": "tooling",
 		"icon": "devicon:git",
 		"proficiency": "senior",
 		"yrsExperience": 13,
@@ -62,6 +68,7 @@
 	{
 		"id": "SCSS",
 		"label": "SASS/SCSS",
+		"area": "frontend",
 		"icon": "devicon:sass",
 		"proficiency": "expert",
 		"yrsExperience": 10,
@@ -71,6 +78,7 @@
 	{
 		"id": "POSTCSS",
 		"label": "PostCSS",
+		"area": "frontend",
 		"icon": "devicon:postcss",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -81,6 +89,7 @@
 	{
 		"id": "TAILWIND",
 		"label": "Tailwind",
+		"area": "frontend",
 		"icon": "devicon:tailwindcss",
 		"proficiency": "senior",
 		"yrsExperience": 6,
@@ -91,6 +100,7 @@
 	{
 		"id": "FLOWBITE",
 		"label": "Flowbite",
+		"area": "frontend",
 		"icon": "framework/flowbite",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -100,6 +110,7 @@
 	{
 		"id": "BOOTSTRAP",
 		"label": "Bootstrap",
+		"area": "frontend",
 		"icon": "devicon:bootstrap",
 		"proficiency": "expert",
 		"yrsExperience": 8,
@@ -109,6 +120,7 @@
 	{
 		"id": "REACT",
 		"label": "React/JSX",
+		"area": "frontend",
 		"icon": "devicon:react",
 		"proficiency": "proficient",
 		"yrsExperience": 5,
@@ -118,6 +130,7 @@
 	{
 		"id": "VUEJS",
 		"label": "VueJS",
+		"area": "frontend",
 		"icon": "devicon:vuejs",
 		"featured": true,
 		"proficiency": "expert",
@@ -128,6 +141,7 @@
 	{
 		"id": "ALPINEJS",
 		"label": "Alpine.js",
+		"area": "frontend",
 		"icon": "devicon:alpinejs",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -138,6 +152,7 @@
 	{
 		"id": "TYPESCRIPT",
 		"label": "TypeScript",
+		"area": "frontend",
 		"icon": "devicon:typescript",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -148,6 +163,7 @@
 	{
 		"id": "ASTRO",
 		"label": "AstroJS",
+		"area": "frontend",
 		"icon": "devicon:astro",
 		"featured": true,
 		"proficiency": "senior",
@@ -160,6 +176,7 @@
 	{
 		"id": "LARAVEL",
 		"label": "Laravel",
+		"area": "backend",
 		"icon": "devicon:laravel",
 		"featured": true,
 		"proficiency": "expert",
@@ -171,6 +188,7 @@
 	{
 		"id": "PINT",
 		"label": "Laravel Pint",
+		"area": "tooling",
 		"icon": "laravel/pint",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -180,6 +198,7 @@
 	{
 		"id": "CASHIER",
 		"label": "Laravel Cashier",
+		"area": "backend",
 		"icon": "laravel/cashier",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -189,6 +208,7 @@
 	{
 		"id": "ECHO",
 		"label": "Laravel Echo",
+		"area": "backend",
 		"icon": "laravel/echo",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -198,6 +218,7 @@
 	{
 		"id": "FORGE",
 		"label": "Laravel Forge",
+		"area": "infrastructure",
 		"icon": "laravel/forge",
 		"proficiency": "senior",
 		"yrsExperience": 5,
@@ -207,6 +228,7 @@
 	{
 		"id": "INERTIA",
 		"label": "Laravel Inertia",
+		"area": "backend",
 		"icon": "laravel/inertia",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -216,6 +238,7 @@
 	{
 		"id": "NOVA",
 		"label": "Laravel Nova",
+		"area": "backend",
 		"icon": "laravel/nova",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -225,6 +248,7 @@
 	{
 		"id": "SANCTUM",
 		"label": "Laravel Sanctum",
+		"area": "backend",
 		"icon": "laravel/sanctum",
 		"proficiency": "senior",
 		"yrsExperience": 5,
@@ -234,6 +258,7 @@
 	{
 		"id": "SCOUT",
 		"label": "Laravel Scout",
+		"area": "backend",
 		"icon": "laravel/scout",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -243,6 +268,7 @@
 	{
 		"id": "SOCIALITE",
 		"label": "Laravel Socialite",
+		"area": "backend",
 		"icon": "laravel/socialite",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -252,6 +278,7 @@
 	{
 		"id": "SPARK",
 		"label": "Laravel Spark",
+		"area": "backend",
 		"icon": "laravel/spark",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -261,6 +288,7 @@
 	{
 		"id": "FILAMENTPHP",
 		"label": "FilamentPHP",
+		"area": "backend",
 		"icon": "devicon:filamentphp",
 		"featured": true,
 		"proficiency": "senior",
@@ -272,6 +300,7 @@
 	{
 		"id": "LIVEWIRE",
 		"label": "Livewire",
+		"area": "frontend",
 		"icon": "laravel/livewire",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -281,6 +310,7 @@
 	{
 		"id": "REVERB",
 		"label": "Laravel Reverb",
+		"area": "backend",
 		"icon": "devicon:laravel",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -290,6 +320,7 @@
 	{
 		"id": "WORDPRESS",
 		"label": "WordPress",
+		"area": "platforms",
 		"icon": "devicon:wordpress",
 		"featured": true,
 		"proficiency": "expert",
@@ -301,6 +332,7 @@
 	{
 		"id": "WOOCOMMERCE",
 		"label": "WooCommerce",
+		"area": "platforms",
 		"icon": "devicon:woocommerce",
 		"proficiency": "senior",
 		"yrsExperience": 9,
@@ -310,6 +342,7 @@
 	{
 		"id": "PUSHER",
 		"label": "Pusher",
+		"area": "backend",
 		"icon": "framework/pusher",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -319,6 +352,7 @@
 	{
 		"id": "MYSQL",
 		"label": "MySQL",
+		"area": "data",
 		"icon": "devicon:mysql",
 		"proficiency": "senior",
 		"yrsExperience": 11,
@@ -328,6 +362,7 @@
 	{
 		"id": "POSTGRESQL",
 		"label": "PostgreSQL",
+		"area": "data",
 		"icon": "devicon:postgresql",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -337,6 +372,7 @@
 	{
 		"id": "SNOWFLAKE",
 		"label": "Snowflake",
+		"area": "data",
 		"icon": "platform/snowflake",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -346,6 +382,7 @@
 	{
 		"id": "CAPACITOR",
 		"label": "Capacitor",
+		"area": "frontend",
 		"icon": "devicon:capacitor",
 		"proficiency": "proficient",
 		"yrsExperience": 1,
@@ -355,6 +392,7 @@
 	{
 		"id": "REDIS",
 		"label": "Redis",
+		"area": "data",
 		"icon": "devicon:redis",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -364,6 +402,7 @@
 	{
 		"id": "WEBPACK",
 		"label": "Webpack",
+		"area": "tooling",
 		"icon": "devicon:webpack",
 		"proficiency": "senior",
 		"yrsExperience": 5,
@@ -373,6 +412,7 @@
 	{
 		"id": "VITEJS",
 		"label": "Vite.js",
+		"area": "tooling",
 		"icon": "devicon:vitejs",
 		"proficiency": "senior",
 		"yrsExperience": 5,
@@ -383,6 +423,7 @@
 	{
 		"id": "GA",
 		"label": "Google Analytics",
+		"area": "platforms",
 		"icon": "google/analytics",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -392,6 +433,7 @@
 	{
 		"id": "GTM",
 		"label": "Google Tag Manager",
+		"area": "platforms",
 		"icon": "google/tag-manager",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -401,6 +443,7 @@
 	{
 		"id": "VULTR",
 		"label": "Vultr",
+		"area": "infrastructure",
 		"icon": "platform/vultr",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -410,6 +453,7 @@
 	{
 		"id": "AWS",
 		"label": "AWS",
+		"area": "infrastructure",
 		"icon": "aws/logo",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -419,6 +463,7 @@
 	{
 		"id": "EC2",
 		"label": "AWS EC2 + ECS",
+		"area": "infrastructure",
 		"icon": "aws/ec2",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -428,6 +473,7 @@
 	{
 		"id": "S3",
 		"label": "AWS S3",
+		"area": "infrastructure",
 		"icon": "aws/s3",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -437,6 +483,7 @@
 	{
 		"id": "RDS",
 		"label": "AWS RDS",
+		"area": "data",
 		"icon": "aws/rds",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -446,6 +493,7 @@
 	{
 		"id": "UBUNTU",
 		"label": "Ubuntu",
+		"area": "infrastructure",
 		"icon": "devicon:ubuntu",
 		"proficiency": "senior",
 		"yrsExperience": 5,
@@ -455,6 +503,7 @@
 	{
 		"id": "SSH",
 		"label": "SSH",
+		"area": "infrastructure",
 		"icon": "devicon:ssh",
 		"proficiency": "senior",
 		"yrsExperience": 5,
@@ -464,6 +513,7 @@
 	{
 		"id": "NGINX",
 		"label": "NGINX",
+		"area": "infrastructure",
 		"icon": "devicon:nginx",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -473,6 +523,7 @@
 	{
 		"id": "API",
 		"label": "REST API",
+		"area": "backend",
 		"icon": "rest-api",
 		"featured": true,
 		"proficiency": "expert",
@@ -483,6 +534,7 @@
 	{
 		"id": "WEBHOOKS",
 		"label": "Webhooks",
+		"area": "backend",
 		"icon": "ph:webhooks-logo-duotone",
 		"proficiency": "expert",
 		"yrsExperience": 8,
@@ -492,6 +544,7 @@
 	{
 		"id": "SWAGGER",
 		"label": "Swagger",
+		"area": "tooling",
 		"icon": "devicon:swagger",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -501,6 +554,7 @@
 	{
 		"id": "INSOMNIA",
 		"label": "Insomnia",
+		"area": "tooling",
 		"icon": "platform/kong",
 		"proficiency": "senior",
 		"yrsExperience": 1,
@@ -510,6 +564,7 @@
 	{
 		"id": "POSTMAN",
 		"label": "Postman",
+		"area": "tooling",
 		"icon": "devicon:postman",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -519,6 +574,7 @@
 	{
 		"id": "NETLIFY",
 		"label": "Netlify",
+		"area": "infrastructure",
 		"icon": "devicon:netlify",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -530,6 +586,7 @@
 	{
 		"id": "FIREBASE",
 		"label": "Firebase",
+		"area": "infrastructure",
 		"icon": "devicon:firebase",
 		"proficiency": "proficient",
 		"yrsExperience": 2,
@@ -539,6 +596,7 @@
 	{
 		"id": "SHOPIFY",
 		"label": "Shopify",
+		"area": "platforms",
 		"icon": "platform/shopify",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -549,6 +607,7 @@
 	{
 		"id": "STRIPE",
 		"label": "Stripe",
+		"area": "platforms",
 		"icon": "platform/stripe",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -558,6 +617,7 @@
 	{
 		"id": "HUBSPOT",
 		"label": "HubSpot CMS",
+		"area": "platforms",
 		"icon": "platform/hubspot",
 		"featured": true,
 		"proficiency": "senior",
@@ -568,6 +628,7 @@
 	{
 		"id": "ACTIVECAMPAIGN",
 		"label": "ActiveCampaign",
+		"area": "platforms",
 		"icon": "platform/activecampaign",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -577,6 +638,7 @@
 	{
 		"id": "MAILCHIMP",
 		"label": "MailChimp",
+		"area": "platforms",
 		"icon": "platform/mailchimp",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -586,6 +648,7 @@
 	{
 		"id": "PIPEDRIVE",
 		"label": "PipeDrive",
+		"area": "platforms",
 		"icon": "platform/pipedrive",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -595,6 +658,7 @@
 	{
 		"id": "TERRAFORM",
 		"label": "Terraform",
+		"area": "infrastructure",
 		"icon": "devicon:terraform",
 		"proficiency": "senior",
 		"yrsExperience": 1,
@@ -604,6 +668,7 @@
 	{
 		"id": "ANSIBLE",
 		"label": "Ansible",
+		"area": "infrastructure",
 		"icon": "devicon:ansible",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -613,6 +678,7 @@
 	{
 		"id": "ALGOLIA",
 		"label": "Algolia",
+		"area": "backend",
 		"icon": "devicon:algolia",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -622,6 +688,7 @@
 	{
 		"id": "PRETTIER",
 		"label": "Prettier",
+		"area": "tooling",
 		"icon": "platform/prettier",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -632,6 +699,7 @@
 	{
 		"id": "ASANA",
 		"label": "Asana",
+		"area": "tooling",
 		"icon": "platform/asana",
 		"proficiency": "senior",
 		"yrsExperience": 1,
@@ -641,6 +709,7 @@
 	{
 		"id": "JIRA",
 		"label": "Jira",
+		"area": "tooling",
 		"icon": "devicon:jira",
 		"proficiency": "senior",
 		"yrsExperience": 3,
@@ -650,6 +719,7 @@
 	{
 		"id": "CLICKUP",
 		"label": "ClickUp + API",
+		"area": "tooling",
 		"icon": "platform/clickup",
 		"proficiency": "senior",
 		"yrsExperience": 5,
@@ -659,6 +729,7 @@
 	{
 		"id": "LINEAR",
 		"label": "Linear",
+		"area": "tooling",
 		"icon": "platform/linear",
 		"proficiency": "senior",
 		"yrsExperience": 1,
@@ -668,6 +739,7 @@
 	{
 		"id": "SENTRY",
 		"label": "Sentry",
+		"area": "infrastructure",
 		"icon": "devicon:sentry",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -677,6 +749,7 @@
 	{
 		"id": "SLACKAPI",
 		"label": "Slack API",
+		"area": "platforms",
 		"icon": "devicon:slack",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -687,6 +760,7 @@
 	{
 		"id": "ZAPIER",
 		"label": "Zapier + API",
+		"area": "platforms",
 		"icon": "platform/zapier",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -697,6 +771,7 @@
 	{
 		"id": "DOCKER",
 		"label": "Docker",
+		"area": "infrastructure",
 		"icon": "devicon:docker",
 		"proficiency": "senior",
 		"yrsExperience": 4,
@@ -706,6 +781,7 @@
 	{
 		"id": "CLAUDE",
 		"label": "Claude",
+		"area": "ai",
 		"icon": "platform/claude",
 		"featured": true,
 		"proficiency": "senior",
@@ -717,6 +793,7 @@
 	{
 		"id": "GPT",
 		"label": "OpenAI GPT",
+		"area": "ai",
 		"icon": "platform/chatgpt",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -726,6 +803,7 @@
 	{
 		"id": "LOVABLE",
 		"label": "Lovable",
+		"area": "ai",
 		"icon": "platform/lovable",
 		"proficiency": "senior",
 		"yrsExperience": 1,
@@ -735,6 +813,7 @@
 	{
 		"id": "MCP",
 		"label": "MCP (Model Context Protocol)",
+		"area": "ai",
 		"icon": "platform/claude",
 		"featured": true,
 		"proficiency": "senior",
@@ -746,6 +825,7 @@
 	{
 		"id": "AGENTIC",
 		"label": "AI Agents / Agentic Systems",
+		"area": "ai",
 		"icon": "ph:robot-duotone",
 		"featured": true,
 		"proficiency": "senior",
@@ -757,6 +837,7 @@
 	{
 		"id": "PROMPTENG",
 		"label": "Prompt & Context Engineering",
+		"area": "ai",
 		"icon": "ph:sparkle-duotone",
 		"proficiency": "senior",
 		"yrsExperience": 2,
@@ -766,6 +847,7 @@
 	{
 		"id": "HTML",
 		"label": "HTML",
+		"area": "frontend",
 		"icon": "devicon:html5",
 		"proficiency": "expert",
 		"yrsExperience": 20,
@@ -776,6 +858,7 @@
 	{
 		"id": "CSS",
 		"label": "CSS",
+		"area": "frontend",
 		"icon": "devicon:css3",
 		"proficiency": "expert",
 		"yrsExperience": 20,
@@ -786,6 +869,7 @@
 	{
 		"id": "NPM",
 		"label": "npm",
+		"area": "tooling",
 		"icon": "devicon:npm",
 		"proficiency": "senior",
 		"yrsExperience": 13,
@@ -795,6 +879,7 @@
 	{
 		"id": "JSON",
 		"label": "JSON",
+		"area": "tooling",
 		"icon": "devicon:json",
 		"proficiency": "expert",
 		"yrsExperience": 18,
@@ -804,6 +889,7 @@
 	{
 		"id": "MARKDOWN",
 		"label": "Markdown",
+		"area": "tooling",
 		"icon": "devicon:markdown",
 		"proficiency": "expert",
 		"yrsExperience": 13,
@@ -813,6 +899,7 @@
 	{
 		"id": "VSCODE",
 		"label": "VS Code",
+		"area": "tooling",
 		"icon": "devicon:vscode",
 		"proficiency": "expert",
 		"yrsExperience": 10,
@@ -822,6 +909,7 @@
 	{
 		"id": "SQLITE",
 		"label": "SQLite",
+		"area": "data",
 		"icon": "devicon:sqlite",
 		"proficiency": "proficient",
 		"yrsExperience": 8,
@@ -831,6 +919,7 @@
 	{
 		"id": "BIOME",
 		"label": "Biome",
+		"area": "tooling",
 		"icon": "devicon:biome",
 		"proficiency": "proficient",
 		"yrsExperience": 2,
@@ -840,6 +929,7 @@
 	{
 		"id": "JAMSTACK",
 		"label": "Jamstack",
+		"area": "frontend",
 		"icon": "devicon:jamstack",
 		"proficiency": "senior",
 		"yrsExperience": 5,
