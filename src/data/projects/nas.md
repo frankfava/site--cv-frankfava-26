@@ -4,13 +4,13 @@ featured: true
 order: 10
 title: "National Auto Service"
 icon: ph:car-duotone
-role : "Part-time CTO + Product Owner"
+role : "Fractional CTO"
 summary: "An internal asset-management platform for vehicle lifecycle tracking - customer portals, contractor coordination, and cashflow workflow automation. Built with Laravel and VueJS."
 caseStudy:
     audience: customer
     problem: Asset management workflows ran on paper and spreadsheets, forcing manual coordination between the internal team, contractors, and customers - and slowing cashflow.
     solution: A purpose-built internal platform with customer + contractor interaction layers, replacing the legacy workflow.
-    build: Designed, built, and operated the system as part-time CTO since 2022 - full ownership of architecture, security, sprint delivery, and product strategy. Brought in a small temporary dev team for larger features.
+    build: Designed, built, and operated the system as fractional CTO since 2022 - full ownership of architecture, security, sprint delivery, and product strategy. Brought in a small temporary dev team for larger features.
     outcome: Cashflow improved, in the CEO's words. Customer relationship maintained over the full engagement.
 startDate: "Jun 2022"
 duration : null

@@ -50,31 +50,29 @@
 		"featuredAchievements": [1],
 		"transferableSkills": ["ability-to-lead", "project-management", "customer-service", "sales-and-business-development"],
 		"employmentType": "Sub-contracting",
-		"role": "Product Owner and part-time CTO",
+		"role": "Fractional CTO",
 		"company": "National Auto Service",
 		"location": "Melbourne, Australia",
 		"locationType": "Remote",
 		"highlight": {
 			"show": true,
-			"label": "Product owner and part-time CTO for an vehicle asset management company"
+			"label": "Fractional CTO for a vehicle asset management company"
 		},
 		"isFreelancing": true,
 		"startDate": "2022-09-01T00:00:00.000-02:00",
-		"summary": "In charge of development of medium-scale internal system.",
+		"summary": "Fractional CTO holding architecture, security and technical direction. Rebuilt the platform from the ground up: an internal operations system plus separate customer and contractor portals, covering roughly 90% of the Australian market.",
 		"responsibilities": [
-			"UX, Development, deployment, and improvement of a new internal system and its accompanying applications.",
-			"Currently acting as their CTO, in charge of security, integrity, development and strategy for the app.",
-			"Fixing bugs, and implementing new features during monthly sprints.",
-			"Identifying and prioritising business critical functions and creating solutions of the internal team.",
-			"Provide consulting on strategy on the company's tech stack and implementation.",
-			"Deliver support to the whole team.",
-			"Manage and train team of temporary developers that I brought in to assist with completing larger tasks.",
-			"Deliver training on how use systems for team members.",
-			"Handle relationships for long-term customers.",
-			"Managed product backlogs and prioritized features based on client and user feedback."
+			"Holding the architecture and technical direction for the platform, and the technology decisions that follow from it.",
+			"In charge of security and data integrity across the internal system and both portals.",
+			"Consulting on strategy for the company's tech stack and its implementation.",
+			"Bringing in, managing and training the contract developers who take on the larger pieces of work.",
+			"Identifying and prioritising business critical functions, and managing the product backlog against client and user feedback.",
+			"Delivering on a monthly sprint cadence: UX, development, deployment and ongoing improvement of the internal system and its accompanying applications.",
+			"Supporting the whole team, and training team members on how to use the systems.",
+			"Handling relationships for long-term customers."
 		],
 		"achievements": [
-			"Built and launched the asset-management platform at National Auto Service as part-time CTO since 2022 - internal tool plus customer and contractor portals, now covering ~90% of Australia.",
+			"Built and launched the asset-management platform at National Auto Service as fractional CTO since 2022 - internal tool plus customer and contractor portals, now covering ~90% of Australia.",
 			"Drastically reshaped the previous workflow to improve cashflow.",
 			"Drove product development from idea to finished solution, including design, development, custom requirements and backlog management."
 		]
