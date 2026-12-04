@@ -19,7 +19,7 @@ const metadata = {
 		{...{
 			eyebrow: ABOUT.focuses.slice(0, 4).join(" · "),
 			subtitle: ABOUT.location?.city,
-			lead: `Standing between a customer's problem and the system that fixes it since ${careerStart().getFullYear()}. Winning the work, designing it, building it, and still being the one called when it breaks years later. Now pointed at AI.`,
+			lead: `I win the work, scope it, design it, build it and run it. There was never a delivery team behind me to hand it to, so what I promised in a room is what I then had to make exist. Doing that since ${careerStart().getFullYear()}, and now pointed at AI.`,
 			footnote: onlyVisibleRoles(ROLES)
 				.map((role) => role.title)
 				.join(" · "),
@@ -28,26 +28,26 @@ const metadata = {
 					title: "Practicalities",
 					content: withPropsAsync(() => import("@/components/onePager/shared/PracticalitiesFilter.astro")),
 				},
+				proof: {
+					title: "What I was handed, and what came of it",
+					content: withPropsAsync(() => import("@/components/onePager/shared/ScenarioProof.astro"), { limit: 3 }),
+				},
 				skills: {
 					title: "Featured skills",
 					content: withPropsAsync(() => import("@/components/onePager/shared/Skills.astro"), { pills: false }),
 				},
 				capabilities: {
 					title: "Capabilities",
-					content: withPropsAsync(() => import("@/components/onePager/shared/Capabilities.astro")),
+					content: withPropsAsync(() => import("@/components/onePager/shared/Capabilities.astro"), { display: "text", stacked: false }),
 				},
 				transferable: {
 					title: "Transferable skills",
 					content: withPropsAsync(() => import("@/components/onePager/shared/TransferableSkills.astro")),
+					hidden: true,
 				},
 				roleLinks: {
 					title: "Hiring for one of these?",
 					content: withPropsAsync(() => import("@/components/onePager/shared/RoleLinks.astro")),
-					hidden: true,
-				},
-				proof: {
-					title: "Proof",
-					content: withPropsAsync(() => import("@/components/onePager/shared/ScenarioProof.astro"), { showHeader: false }),
 					hidden: true,
 				},
 				achievements: {

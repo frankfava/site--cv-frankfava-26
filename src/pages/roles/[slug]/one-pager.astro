@@ -40,6 +40,10 @@ const metadata = {
 					title: "Practicalities",
 					content: withPropsAsync(() => import("@/components/onePager/shared/PracticalitiesFilter.astro")),
 				},
+				caseStudies: {
+					title: "What I was handed, and what came of it",
+					content: withPropsAsync(() => import("@/components/onePager/shared/RoleCaseStudy.astro"), { limit: 1 }),
+				},
 				mappings: {
 					title: "What I bring → what the role needs",
 					content: withPropsAsync(() => import("@/components/onePager/shared/RoleTopMappings.astro"), { limit: 2 }),
@@ -47,6 +51,7 @@ const metadata = {
 				projects: {
 					title: "Featured projects",
 					content: withPropsAsync(() => import("@/components/onePager/shared/RoleProjects.astro"), { limit: 1 }),
+					hidden: true,
 				},
 				skills: {
 					title: "Featured skills",
@@ -59,6 +64,7 @@ const metadata = {
 				transferable: {
 					title: "Transferable skills",
 					content: withPropsAsync(() => import("@/components/onePager/shared/TransferableSkills.astro")),
+					hidden: true,
 				},
 			}),
 		}}
