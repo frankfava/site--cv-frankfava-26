@@ -9,7 +9,7 @@ startDate: "Nov 2024"
 duration : 2
 highlights : [
 	"Upgraded from previous WordPress website that I built.",
-	"Used AstroJS to priortise speed and SEO.",
+	"Used AstroJS to prioritise speed and SEO.",
 	"100/100 SEO Score on Google Lighthouse.",
 	"Used FilamentPHP and Laravel to provide admin panel as a headless provider.",
 	"Create RSS feeds and sitemap from server side to handle headless content.",

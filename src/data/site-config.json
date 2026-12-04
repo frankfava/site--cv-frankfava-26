@@ -16,7 +16,7 @@
 			"index": true
 		},
 		"author": "Frank Fava",
-		"description": "Frank Fava - Engineering leader and hands-on builder. %coding_years years winning the work, designing it and building it, with %customer_years years of a customer in front of me and leading the people who build the rest since 2020. Now building and running LLM and agent systems in production, including a self-hosted MCP server I administer. Targeting Engineering Manager, Solutions Architect and Forward Deployed Engineer roles where the same person owns the architecture and the team.",
+		"description": "Frank Fava - I win the work, scope it, design it, build it and run it. %coding_years years with no delivery team behind me, so what I promised in a room is what I then had to make exist, and I am still the one called when it breaks. Now building and running LLM and agent systems in production, including a self-hosted MCP server I administer. Targeting Engineering Manager, Solutions Architect and Forward Deployed Engineer roles where the same person owns the architecture and the team.",
 		"openGraph": {
 			"images": [
 				{
@@ -94,9 +94,9 @@
 		"name": "Frank Fava",
 		"focuses": ["Team Leadership", "Solutions Architecture", "AI", "Full-Stack Engineering"],
 		"availability": {
-			"noticeRequired": "Minimal",
-			"status": "available",
-			"text": "Available"
+			"noticeRequired": "Two to three months",
+			"status": "notice_required",
+			"text": "Notice Required"
 		},
 		"dob": "1990-07-31T21:28:00.000+09:00",
 		"location": {
@@ -114,7 +114,7 @@
 			}
 		],
 		"linguistics": {
-			"summary": "I understand a lot of Swedish but can't speak it fluently yet. English is the most effective way to communicate with me. This hasn't been a friction point in Stockholm's tech scene so far, but I'm actively improving.",
+			"summary": "I understand a lot of Swedish but can't speak it fluently yet, and I'm actively improving. I have worked at companies where Swedish was the company language. English is the most effective way to communicate with me.",
 			"languages": [
 				{
 					"language": "English",

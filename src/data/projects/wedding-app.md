@@ -8,8 +8,8 @@ duration : 4
 highlights : [
 	"Provide a secure login for guests using a unique 'code' that is sent to them on their invitation.",
 	"Each guest on the invitation can RSVP online for one or more events they have been invited to.",
-	"Provide information about the mutliple events. eg. Ceremony and Reception.",
-	"Add additional features like a photo gallery and timetiable for the events."
+	"Provide information about the multiple events. eg. Ceremony and Reception.",
+	"Add additional features like a photo gallery and timetable for the events."
 ]
 skills : [
     "HTML",
