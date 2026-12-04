@@ -162,8 +162,8 @@
 			"leadership": 55
 		},
 		"employers": ["cool-company", "nas"],
-		"role": "Independent, then part-time CTO",
-		"note": "Went independent and picked up NAS. The technology call became entirely mine: architecture, security, roadmap."
+		"role": "Independent, then fractional CTO",
+		"note": "Took the fractional CTO seat at NAS, six years after first working with them. The technology call became entirely mine: architecture, security, roadmap."
 	},
 	{
 		"id": "2023",
@@ -174,7 +174,7 @@
 			"leadership": 65
 		},
 		"employers": ["nas"],
-		"note": "Reshaped the dispatch workflow and measurably improved their cashflow. Brought in and managed contract developers."
+		"note": "Reshaped the dispatch workflow and measurably improved their cashflow. Held the architecture and decided what got built and in what order."
 	},
 	{
 		"id": "2024",

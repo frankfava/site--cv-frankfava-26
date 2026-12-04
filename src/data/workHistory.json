@@ -65,7 +65,7 @@
 			"Holding the architecture and technical direction for the platform, and the technology decisions that follow from it.",
 			"In charge of security and data integrity across the internal system and both portals.",
 			"Consulting on strategy for the company's tech stack and its implementation.",
-			"Bringing in, managing and training the contract developers who take on the larger pieces of work.",
+			"Holding the architecture and technical direction that the developers on the larger pieces of work build inside.",
 			"Identifying and prioritising business critical functions, and managing the product backlog against client and user feedback.",
 			"Delivering on a monthly sprint cadence: UX, development, deployment and ongoing improvement of the internal system and its accompanying applications.",
 			"Supporting the whole team, and training team members on how to use the systems.",
@@ -94,7 +94,6 @@
 			"Creating websites, using WordPress, HubSpot CMS, and AstroJS with Laravel as the backend (via Headless CMS)",
 			"Developed and maintained backend services using PHP and Laravel.",
 			"Designed and implemented frontend user interfaces using modern JavaScript frameworks, such as VueJS and React to integrate with server-side logic.",
-			"Manage and train team of temporary developers that I brought in to assist with completing larger projects.",
 			"Deeply understand customers to identify pain points, define relevant solutions, and uncover business opportunities.",
 			"Market my services and close new sales."
 		],
@@ -133,11 +132,11 @@
 		],
 		"achievements": [
 			"Co-created an open-source dev tool, HubSpot FieldsJS, at iGoMoon - <a href=\"https://developers.hubspot.com/docs/guides/cms/content/fields/write-fields-using-javascript#overview:~:text=%40iGoMoon/hubspot%2Dfields%2Djs\" target=\"_blank\">adopted by the HubSpot core team</a> into their official documentation.",
-			"Ascended to Lead Developer with 6 months of starting and quickly became the primary developer for more complex projects.",
+			"Ascended to Lead Developer within 6 months of starting and quickly became the primary developer for more complex projects.",
 			"Created the <a href=\"https://github.com/iGoMoon/developer-coding-task\" target=\"_blank\">Developer Coding Task</a> that developer candidates completed as part of the hiring process.",
 			"Brought in multiple customers from my previous business (FLIC Sites) that wanted to continue to work with me.",
 			"Ran trainings with team members to update them on the latest practices so the development team collaborated better.",
-			"Created an in-house application that all team members and team leaders could use to track their perfomance KPIs, working with the CFO to make sure everything was accurate.",
+			"Created an in-house application that all team members and team leaders could use to track their performance KPIs, working with the CFO to make sure everything was accurate.",
 			"Once my employment ended, I was kept on as a contractor to help with projects that required specific knowledge.",
 			"Organised After Works (AW) for team members on a regular basis."
 		]
@@ -160,7 +159,7 @@
 		"responsibilities": [
 			"Lead development on websites to be delivered to customer",
 			"Work closely with the design and copy writing team.",
-			"Develop the main product of a \"Coaching Website in a box\" in a replicable way that required no coding experience from the non-'tech savy' end user."
+			"Develop the main product of a \"Coaching Website in a box\" in a replicable way that required no coding experience from the non-'tech savvy' end user."
 		],
 		"achievements": [
 			"A little while after I chose to terminate my contract, Focused Results was shut down and any customer that needed work were referred to me by the owner. Many of these became repeat customers for me at FLIC Sites."
@@ -186,16 +185,15 @@
 			"Create Websites and build digital solutions using WordPress.",
 			"Develop custom plugins and themes depending on the customers needs.",
 			"Hands-on PM experience delivering top-notch end user experiences in B2B context.",
-			"Manage team of temporary developers that I brought in to assist with completing larger projects.",
 			"Handle all aspects of relationship for long-term customers.",
 			"Market my services and close new sales."
 		],
 		"achievements": [
-			"Completed 160+ projects across 5 years running FLIC Sites (digital agency).",
+			"Completed 160+ projects across six years running FLIC Sites (digital agency).",
 			"Product owner for multiple projects, managing projects from start to deployment. Leading agile digital projects on larger web projects.",
 			"Created a replicable foundation for creating website for my customers, that I could easily extend and customise according to their needs and project requirements.",
 			"Developed WordPress plugins that I could implement for all customers, adding functionality via shortcodes, gutenberg blocks, and extensions for 3rd-party plugins.",
-			"Complete a wide array of projects: Landing Pages, Micro Sites, Full websites, E-commerce sites, Memberhsip sites and Learning Management systems for online courses."
+			"Complete a wide array of projects: Landing Pages, Micro Sites, Full websites, E-commerce sites, Membership sites and Learning Management systems for online courses."
 		]
 	},
 	{
