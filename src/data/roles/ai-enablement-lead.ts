@@ -9,8 +9,7 @@ export const blueprint = buildBlueprint(buildRoleStructure("AI Enablement Lead")
 export const entry: BlueprintEntry = {
 	slug: "ai-enablement-lead",
 	title: "AI Enablement Lead",
-	description:
-		"Teaching people to use a technology was my profession before I wrote code. Now the technology is AI, I build and run it myself, and I have had to write the guardrails for a system I depend on.",
+	description: "I run what I build, unattended, in production. Getting an organisation to actually use AI, and writing the rules that let it move fast safely.",
 	blueprint,
 	config: {
 		// search: { enabled: false },
@@ -19,7 +18,7 @@ export const entry: BlueprintEntry = {
 };
 
 export const definition: RoleDefinition = {
-	summary: "Getting an organisation to actually use AI, and writing the rules that let it move fast safely.",
+	summary: "I run what I build, unattended, in production. Enablement from practice rather than from a deck.",
 	slug: entry.slug,
 	featuredSkills: ["CLAUDE", "MCP", "AGENTIC", "PROMPTENG", "GPT", "LOVABLE", "DOCKER", "ANSIBLE", "API", "GITHUB"],
 	featuredCapabilities: ["ai", "lead", "arch", "code"],
@@ -30,11 +29,11 @@ export const definition: RoleDefinition = {
 	pitch: {
 		whyNow: {
 			paragraphs: [
-				`Enablement is a teaching job with an engineering problem underneath it, and I have done both halves for a living. I spent five years as a professional coach before software paid me anything, running seminars, webinars and facilitated workshops and building a ten-week course. Then ${codingYears()} years engineering, the last ${yearsIn("nas")} of them owning product direction as part-time CTO at <a href="/experience#history">National Auto Service</a>.`,
+				`Enablement is a teaching job with an engineering problem underneath it, and owning the whole arc means I have done both halves for a living. Five years as a professional coach before software paid me anything, running seminars, webinars and facilitated workshops and building a ten-week course. Then ${codingYears()} years engineering, the last ${yearsIn("nas")} of them owning product direction as fractional CTO at <a href="/experience#history">National Auto Service</a>.`,
 				`What makes this the right seat now is that I am not enabling a technology I read about. I build and operate agentic systems daily, and I have had to decide what they are allowed to touch, which model runs them, and how a change to an agent gets reviewed before it ships. Adoption fails on the second month, not the first, and the reason is usually that nobody wrote the rules or stayed around to answer questions.`,
 			],
 		},
-		lead: "Enablement needs three things at once: someone who can teach, someone the engineers take seriously, and someone willing to write the policy nobody wants to own. I have done all three, and I run the AI myself rather than advising from the outside.",
+		lead: "Enablement needs someone who can teach, someone the engineers take seriously, and someone willing to write the policy nobody wants to own. I run my own agents in production every day, so I am enabling from practice rather than advising from the outside.",
 		pillars: [
 			{
 				icon: "ph:chalkboard-teacher-duotone",
@@ -44,7 +43,7 @@ export const definition: RoleDefinition = {
 			{
 				icon: "ph:robot-duotone",
 				title: "I run the AI I would be enabling",
-				body: "A self-hosted agentic system I operate every day as a real dependency: my own MCP server, custom agents and skills that take real actions unattended on a schedule. I am not demonstrating a tool I evaluated. I am describing the one I depend on, which is a different kind of credibility in front of engineers.",
+				body: "A self-hosted agentic system I operate every day as a real dependency: my own MCP server, custom agents and skills that take real actions unattended on a schedule. I am not demonstrating a tool I evaluated. I am describing the one I depend on, which is a different kind of credibility in front of engineers. I have also put it into a customer's platform: National Auto Service has run an MCP server in production since November 2026.",
 			},
 			{
 				icon: "ph:shield-check-duotone",
@@ -54,7 +53,7 @@ export const definition: RoleDefinition = {
 			{
 				icon: "ph:translate-duotone",
 				title: "Between the business and the engineers, in the same day",
-				body: `Product Owner and part-time CTO at National Auto Service for ${yearsIn("nas")} years, driving product from idea to finished solution with a dev team I brought in and managed. Before that, five years running my own agency across 160+ projects as the person selling the work and the person building it. Translating what a business wants into what an engineer should do is the ordinary shape of my week, not a skill I would be learning here.`,
+				body: `Product Owner and fractional CTO at National Auto Service for ${yearsIn("nas")} years, driving product from idea to finished solution, deciding what got built and in what order. Before that, five years running my own agency across 160+ projects as the person selling the work and the person building it. Translating what a business wants into what an engineer should do is the ordinary shape of my week, not a skill I would be learning here.`,
 			},
 		],
 		whatTranslates: {
@@ -64,12 +63,17 @@ export const definition: RoleDefinition = {
 				{ from: "A ten-week course, part self-directed and part one to one", to: "building enablement material people finish rather than bookmark." },
 				{ from: "Internal trainings at iGoMoon to keep a dev team current", to: "an AI champions programme and day-to-day support inside an engineering org." },
 				{ from: "Guardrails, tool scoping and change control on my own agentic system", to: "usage policy, access rules and standards that survive contact with a deadline." },
-				{ from: "Part-time CTO and Product Owner at National Auto Service", to: "coordinating agent and internal-tool builds with engineers." },
+				{ from: "Fractional CTO and Product Owner at National Auto Service", to: "coordinating agent and internal-tool builds with engineers." },
 				{ from: "Publishing my delivery method as a Claude Code skill anyone can run", to: "turning what works into something the rest of the organisation can pick up." },
 			],
 		},
 	},
 	mappings: [
+		{
+			from: { label: "MCP server in production at National Auto Service since November 2026" },
+			to: "Putting agent access into a business's real systems without opening them up",
+			note: "Read only, with permissions scoped per role. The CEO can query across the whole company and run free-form SQL. The admin team cannot.",
+		},
 		{
 			from: { label: "Five years as a professional coach: seminars, webinars, facilitated workshops, a 10-week course" },
 			to: "Running the training and workshops that make AI adoption stick",
@@ -91,9 +95,9 @@ export const definition: RoleDefinition = {
 			note: "Enablement inside an engineering org, including the unglamorous part where you build the thing people actually open.",
 		},
 		{
-			from: { label: `Product Owner and part-time CTO at National Auto Service (${yearsIn("nas")} years)` },
+			from: { label: `Product Owner and fractional CTO at National Auto Service (${yearsIn("nas")} years)` },
 			to: "Coordinating agent and internal-tool builds with engineers",
-			note: "Drove product from idea to finished solution, including custom requirements and backlog, with a dev team I brought in and managed.",
+			note: "Drove product from idea to finished solution, including custom requirements and backlog, deciding what got built and in what order.",
 		},
 		{
 			from: { label: "Published a Claude Code skill (Create MVP) and a Lovable prompt builder + output analyser" },

@@ -30,7 +30,7 @@ export const definition: RoleDefinition = {
 			{
 				icon: "ph:code-duotone",
 				title: "A real builder, not a presenter pretending",
-				body: "Over a decade hands-on with web platforms - Laravel, Vue, Astro, the WordPress ecosystem, and the SEO/performance plumbing around them. I've shipped products as a freelancer, a lead developer, and a part-time CTO. When I demo a tool, I've used it under real constraints, not just read the docs.",
+				body: "Over a decade hands-on with web platforms - Laravel, Vue, Astro, the WordPress ecosystem, and the SEO/performance plumbing around them. I've shipped products as a freelancer, a lead developer, and a fractional CTO. When I demo a tool, I've used it under real constraints, not just read the docs.",
 			},
 			{
 				icon: "ph:chalkboard-teacher-duotone",

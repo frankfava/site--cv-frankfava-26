@@ -2,15 +2,14 @@ import { buildRoleStructure } from "../blueprints/role";
 import { buildBlueprint } from "@/lib/blueprints";
 import type { BlueprintEntry } from "@/lib/blueprints";
 import type { RoleDefinition } from "@/lib/roles";
-import { codingYears, yearsIn } from "@/lib/spans";
+import { nasClientYears, yearsIn } from "@/lib/spans";
 
 export const blueprint = buildBlueprint(buildRoleStructure("Forward Deployed Engineer"));
 
 export const entry: BlueprintEntry = {
 	slug: "forward-deployed-engineer",
 	title: "Forward Deployed Engineer",
-	description:
-		"The role I have been doing without the title. Embedded in customer systems for years at a time, shipping the working software rather than the advice, and turning what worked into something reusable.",
+	description: "I have been the whole team in front of a customer. 160+ engagements won, scoped, built and run, with nobody behind me to escalate to.",
 	blueprint,
 	config: {
 		// search: { enabled: false },
@@ -19,7 +18,7 @@ export const entry: BlueprintEntry = {
 };
 
 export const definition: RoleDefinition = {
-	summary: "Embedded with the customer, owning the technical call from first conversation to production.",
+	summary: "I have been the whole team in front of a customer. Winning it, scoping it, designing it, building it, and running it afterwards.",
 	hidden: false,
 	slug: entry.slug,
 	featuredSkills: ["CLAUDE", "LARAVEL", "PHP", "VUEJS", "REACT", "ASTRO", "TYPESCRIPT", "AWS", "DOCKER", "API", "POSTGRESQL", "FILAMENTPHP"],
@@ -31,16 +30,16 @@ export const definition: RoleDefinition = {
 	pitch: {
 		whyNow: {
 			paragraphs: [
-				`${codingYears()} years building, much of it embedded directly in customers' systems as a freelancer and part-time CTO. Forward Deployed Engineer is the role I have effectively been doing without the title. It is the post-sales half of the work: moving into the customer's environment and making the thing real there.`,
+				`Forward Deployed Engineer is the role I have been doing without the title. 160+ engagements that each started in a room with a customer and ended with something running in their environment. No pre-sales team ahead of me and no delivery team behind me, which is the whole shape of the job.`,
 				`An FDE lands after the deal is signed and owns the gap between "great product" and "working in production for <em>this</em> customer." That has been my whole career: land in an unfamiliar codebase or business, build the thing that fits it, and stay until it sticks.`,
 			],
 		},
-		lead: "An FDE embeds with a customer and turns a product into a production system that sticks. I have spent my career building inside other people's systems, being the person they call, and turning what worked into something the next engagement can reuse.",
+		lead: "An FDE embeds with a customer and turns a product into a production system that sticks. I have been the whole team in front of a customer for most of my career, so there was never anyone to escalate to or hand the build off to.",
 		pillars: [
 			{
 				icon: "ph:wrench-duotone",
 				title: "Building production systems inside customer environments",
-				body: `Years building and operating production software inside other people's systems and constraints - most notably ${yearsIn("nas")} years as part-time CTO at National Auto Service, owning the platform end to end. These were systems I shipped, ran, and kept alive, rather than prototypes handed over a wall.`,
+				body: `Years building and operating production software inside other people's systems and constraints - most notably National Auto Service, a customer of ${nasClientYears()} years and mine as fractional CTO for the last ${yearsIn("nas")}, owning the platform end to end. These were systems I shipped, ran, and kept alive, rather than prototypes handed over a wall.`,
 			},
 			{
 				icon: "ph:package-duotone",
@@ -71,7 +70,7 @@ export const definition: RoleDefinition = {
 	},
 	mappings: [
 		{
-			from: { label: `Part-time CTO embedded at National Auto Service (${yearsIn("nas")} years, built + operated in prod)` },
+			from: { label: `Embedded at National Auto Service for ${nasClientYears()} years, fractional CTO for the last ${yearsIn("nas")}` },
 			to: "Working within customer systems to build and run production applications",
 			note: "Owned architecture, security and delivery for a platform now used across ~90% of Australia - and stayed to operate it.",
 		},

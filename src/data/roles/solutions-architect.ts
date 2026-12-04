@@ -9,8 +9,7 @@ export const blueprint = buildBlueprint(buildRoleStructure("Solutions Architect"
 export const entry: BlueprintEntry = {
 	slug: "solutions-architect",
 	title: "Solutions Architect",
-	description:
-		"I have been the account exec and the engineer in the same room for 160+ projects. Architecture I owned, agentic systems I built and run, and the pre-sales half most architects have never done.",
+	description: "I only ever promised what I then had to build. Discovery, architecture and the business case, from someone who stayed accountable for the delivery.",
 	blueprint,
 	config: {
 		// search: { enabled: false },
@@ -19,7 +18,7 @@ export const entry: BlueprintEntry = {
 };
 
 export const definition: RoleDefinition = {
-	summary: "The first technical voice a customer hears. Discovery, demos, architecture, business case.",
+	summary: "I only ever promised what I then had to build myself, which is a very effective discipline on what you promise.",
 	slug: entry.slug,
 	featuredSkills: ["LARAVEL", "PHP", "VUEJS", "ASTRO", "TYPESCRIPT", "REACT", "AWS", "DOCKER", "CLAUDE", "API", "POSTGRESQL", "FILAMENTPHP"],
 	featuredCapabilities: ["cust", "arch", "ai", "code"],
@@ -30,11 +29,11 @@ export const definition: RoleDefinition = {
 	pitch: {
 		whyNow: {
 			paragraphs: [
-				`${codingYears()} years building, the last few freelance, including ${yearsIn("nas")} years owning the architecture and product roadmap as part-time CTO at <a href="/experience#history">National Auto Service</a>. Solutions Architect work is the part I have been doing in fragments my whole career: scoping a customer's actual problem, defending the proposal against the alternatives, and staying with the build until it is a system that survives the renewal.`,
+				`Solutions Architect is the whole arc with its first half made explicit. ${codingYears()} years building, the last few freelance, including ${yearsIn("nas")} years owning the architecture and the product roadmap as fractional CTO at <a href="/experience#history">National Auto Service</a>. Scoping the actual problem, defending the proposal against the alternatives, then staying with the build until it survives the renewal.`,
 				`Concretely, that means partnering with an account executive to translate a customer's goals into an architecture they'll commit to - serving as the technical advisor across the whole adoption journey, from discovery and evaluation through to deployment, keeping business objectives and technical implementation pointed at the same target the entire way.`,
 			],
 		},
-		lead: "An SA turns a customer's messy reality into a system that ships and then survives. I have spent my career doing the three parts of that separately: designing the system, leading the build, and selling the value.",
+		lead: "An SA turns a customer's messy reality into a system that ships and then survives. I argued the proposal, drew the architecture and then built it, every time, because there was no delivery team to hand it to.",
 		pillars: [
 			{
 				icon: "ph:robot-duotone",
@@ -44,7 +43,7 @@ export const definition: RoleDefinition = {
 			{
 				icon: "ph:blueprint-duotone",
 				title: "Architectural ownership, repeatedly",
-				body: `Part-time CTO for ${yearsIn("nas")} years at National Auto Service, spear-headed three admin panels and a delta ingestion rebuild that stopped it rewriting every row on every run at SAVR, and was the backend engineer on the integration that put crypto trading into a Stockholm fintech. I have owned the call, not only the diff.`,
+				body: `Fractional CTO for ${yearsIn("nas")} years at National Auto Service, spear-headed three admin panels and a delta ingestion rebuild that stopped it rewriting every row on every run at SAVR, and was the backend engineer on the integration that put crypto trading into a Stockholm fintech. I have owned the call, not only the diff.`,
 			},
 			{
 				icon: "ph:money-wavy-duotone",
@@ -68,7 +67,7 @@ export const definition: RoleDefinition = {
 				{ from: "Owning solutions end-to-end as a freelancer", to: "owning the architecture call, not just the diff." },
 				{ from: "Defending technical proposals against bigger competitors", to: "pre-sales conversations against alternatives." },
 				{ from: "Multi-stack delivery across 160+ projects", to: "solution-shaping that isn't married to a single technology." },
-				{ from: "Part-time CTO at NAS", to: "understanding how solutions actually land in a team's workflow, not just on the architecture diagram." },
+				{ from: "Fractional CTO at NAS", to: "understanding how solutions actually land in a team's workflow, not just on the architecture diagram." },
 				{ from: "Five years coaching + agency selling", to: "translating between technical and non-technical stakeholders." },
 			],
 		},
@@ -85,7 +84,7 @@ export const definition: RoleDefinition = {
 			note: "Turned my own delivery method into a skill anyone can run, and shipped tools that help others build with AI.",
 		},
 		{
-			from: { label: `Part-time CTO at National Auto Service (${yearsIn("nas")} years)` },
+			from: { label: `Fractional CTO at National Auto Service (${yearsIn("nas")} years)` },
 			to: "Owning architecture under real-world constraints",
 			note: "Drove tech strategy, security and delivery for an internal asset-management platform now used across ~90% of Australia.",
 		},

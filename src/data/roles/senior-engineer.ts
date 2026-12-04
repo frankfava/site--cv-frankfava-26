@@ -3,14 +3,14 @@ import { buildBlueprint } from "@/lib/blueprints";
 import type { BlueprintEntry } from "@/lib/blueprints";
 import type { RoleDefinition } from "@/lib/roles";
 import { codingYears, yearsIn } from "@/lib/spans";
-import { inWords } from "@/utils/number";
 
 export const blueprint = buildBlueprint(buildRoleStructure("Senior Engineer"));
 
 export const entry: BlueprintEntry = {
 	slug: "senior-engineer",
 	title: "Senior Engineer",
-	description: "Multi-stack production depth, a habit of building the tool when the work repeats, and the architecture call as well as the diff.",
+	description:
+		"I own the whole arc, and I never stopped wanting the keyboard. Multi-stack production depth, a habit of building the tool when the work repeats, and the architecture call as well as the diff.",
 	blueprint,
 	config: {
 		// search: { enabled: false },
@@ -19,7 +19,7 @@ export const entry: BlueprintEntry = {
 };
 
 export const definition: RoleDefinition = {
-	summary: `${inWords(codingYears(), "Sentence")} years of it. I still want the keyboard, and I want a say in what gets built with it.`,
+	summary: "I win the work, scope it, design it, build it and run it. Then I maintain it for years, which is why I know what the shortcut costs.",
 	slug: entry.slug,
 	featuredSkills: ["LARAVEL", "PHP", "VUEJS", "TYPESCRIPT", "ASTRO", "POSTGRESQL", "DOCKER", "API", "CLAUDE", "FILAMENTPHP", "TERRAFORM"],
 	featuredCapabilities: ["code", "arch", "ai", "cust"],
@@ -28,7 +28,16 @@ export const definition: RoleDefinition = {
 	featuredCertifications: ["testdome-laravel", "testdome-rest-api", "testdome-leadership", "testdome-logical", "testdome-abstract", "testdome-ai"],
 	featuredTransferableSkills: ["ability-to-lead", "project-management", "team-player", "coaching-skills"],
 	pitch: {
-		lead: `${codingYears()} years building, multi-stack. Most recently Senior Software Engineer at SAVR, a Stockholm fintech, where I shipped three production admin panels and a delta ingestion rebuild that stopped it rewriting every row on every run. I ship production code in Laravel, Vue, React and Astro, and I own the architecture call when it matters.`,
+		lead: `I have been maintaining what I shipped at National Auto Service for ${yearsIn("nas")} years, so I write code on the assumption that I am the one still running it. Most recently Senior Software Engineer at SAVR, a Stockholm fintech, where I shipped three production admin panels and a delta ingestion rebuild that stopped it rewriting every row on every run.`,
+		whatTranslates: {
+			title: "What owning the whole arc gives a senior engineer",
+			bullets: [
+				{ from: `Still maintaining National Auto Service after ${yearsIn("nas")} years`, to: "code written for whoever runs it next, because that has always been me." },
+				{ from: "Argued 160+ proposals before building any of them", to: "estimates I have had to live with, and the habit of saying what something will actually cost." },
+				{ from: "Sole technical voice on a production platform", to: "owning the architecture call, then shipping the diff that follows from it." },
+				{ from: "Published a developer tool another vendor adopted", to: "building the tool when the work repeats, instead of repeating the work." },
+			],
+		},
 		pillars: [
 			{
 				icon: "ph:hammer-duotone",
@@ -43,7 +52,7 @@ export const definition: RoleDefinition = {
 			{
 				icon: "ph:users-three-duotone",
 				title: "Technical leadership where it counts",
-				body: `Lead Full-stack Developer at iGoMoon, running code reviews and retros, sitting in on hiring, and training junior developers. Part-time CTO at National Auto Service for ${yearsIn("nas")} years, owning architecture, security and delivery for a platform now used across ~90% of Australia.`,
+				body: `Lead Full-stack Developer at iGoMoon, running code reviews and retros, sitting in on hiring, and training junior developers. Fractional CTO at National Auto Service for ${yearsIn("nas")} years, owning architecture, security and delivery for a platform now used across ~90% of Australia.`,
 			},
 			{
 				icon: "ph:sparkle-duotone",
@@ -54,7 +63,7 @@ export const definition: RoleDefinition = {
 	},
 	mappings: [
 		{
-			from: { label: `Part-time CTO at National Auto Service (${yearsIn("nas")} years)` },
+			from: { label: `Fractional CTO at National Auto Service (${yearsIn("nas")} years)` },
 			to: "Owning architecture in production, not just shipping features",
 			note: "Drove tech strategy, security and delivery for an internal asset-management platform now used across ~90% of Australia.",
 		},
