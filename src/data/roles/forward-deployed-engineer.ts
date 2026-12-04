@@ -72,7 +72,7 @@ export const definition: RoleDefinition = {
 		{
 			from: { label: `Embedded at National Auto Service for ${nasClientYears()} years, fractional CTO for the last ${yearsIn("nas")}` },
 			to: "Working within customer systems to build and run production applications",
-			note: "Owned architecture, security and delivery for a platform now used across ~90% of Australia - and stayed to operate it.",
+			note: "Owned architecture, security and delivery for the platform, and stayed to operate it.",
 		},
 		{
 			from: { label: "Shipped FilamentPHP tooling inside SAVR's stack" },

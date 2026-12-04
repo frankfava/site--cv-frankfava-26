@@ -32,7 +32,7 @@ export const SCENARIOS: Scenario[] = [
 			eyebrow: "AI",
 			title: "We want agents in front of customers and we don't know where to start.",
 		},
-		eyebrow: "National Auto Service and Frankenverse · in production since Nov 2026",
+		eyebrow: "National Auto Service, Frankenverse · in production since Nov 2026",
 		title: "There is one in a customer's system right now, and read only was the decision.",
 		body: "National Auto Service has run an MCP server in production since November 2026. It gives the admin team analytics through an agent, with permissions scoped per role: the CEO can query across the whole company and run free-form SQL, the admin team cannot. Read only is a choice about blast radius, not a limit of the tool. A separate system of my own has run daily since February 2026, unconnected to theirs: my own knowledge base wired to Claude through a self-hosted MCP server on a VPS I administer, with explicit tool scopes, guardrails, version-controlled definitions and scheduled runs nobody watches. Almost everyone has run an agent once. Running one unattended for months is where you find out what it does when nobody is looking.",
 		proof: [
@@ -66,7 +66,6 @@ export const SCENARIOS: Scenario[] = [
 		body: "A customer brings a truck that needs work, NAS finds a mechanic, the mechanic reports back. All of it lived in phone calls and spreadsheets. What exists now is one domain model with three surfaces on it: internal operations, a customer portal and a contractor portal. A customer sees their own vehicles without ringing anybody, and a contractor sees only the jobs that are theirs. I argued the security, integrity and roadmap decisions in front of a CEO measured on fleet uptime rather than architecture, and I am still the one who gets called when it breaks.",
 		proof: [
 			{ figure: "3", note: "surfaces on one domain model" },
-			{ figure: "~90%", note: "of the Australian market" },
 			{ figure: `${nasClientYears()} yrs`, note: "with the same client" },
 		],
 	},

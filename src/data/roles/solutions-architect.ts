@@ -86,7 +86,7 @@ export const definition: RoleDefinition = {
 		{
 			from: { label: `Fractional CTO at National Auto Service (${yearsIn("nas")} years)` },
 			to: "Owning architecture under real-world constraints",
-			note: "Drove tech strategy, security and delivery for an internal asset-management platform now used across ~90% of Australia.",
+			note: "Drove tech strategy, security and delivery for an internal asset-management platform.",
 		},
 		{
 			from: { label: "Spear-headed 3 admin panels + data-ingestion delta system at SAVR" },

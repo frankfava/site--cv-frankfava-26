@@ -50,7 +50,7 @@ export const definition: RoleDefinition = {
 			{
 				icon: "ph:blueprint-duotone",
 				title: "Owning technical direction and delivery",
-				body: `Fractional CTO at National Auto Service for ${inWords(yearsIn("nas"))} years. Owned architecture, security, sprint delivery and product strategy for a platform now used across ~90% of Australia. I set the direction and stayed accountable for what shipped, not just for my own diffs.`,
+				body: `Fractional CTO at National Auto Service for ${inWords(yearsIn("nas"))} years. Owned architecture, security, sprint delivery and product strategy. I set the direction and stayed accountable for what shipped, not just for my own diffs.`,
 			},
 			{
 				icon: "ph:sparkle-duotone",
@@ -83,7 +83,7 @@ export const definition: RoleDefinition = {
 		{
 			from: { label: `Fractional CTO at National Auto Service (${yearsIn("nas")} years)` },
 			to: "Owning a team's technical direction, delivery and priorities",
-			note: "Set architecture, security and product strategy and stayed accountable for delivery on a platform now used across ~90% of Australia.",
+			note: "Set architecture, security and product strategy, and stayed accountable for what shipped.",
 		},
 		{
 			from: { label: "Held the architecture and technical direction developers worked inside at National Auto Service" },

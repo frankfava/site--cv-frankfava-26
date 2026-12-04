@@ -52,7 +52,7 @@ export const definition: RoleDefinition = {
 			{
 				icon: "ph:users-three-duotone",
 				title: "Technical leadership where it counts",
-				body: `Lead Full-stack Developer at iGoMoon, running code reviews and retros, sitting in on hiring, and training junior developers. Fractional CTO at National Auto Service for ${yearsIn("nas")} years, owning architecture, security and delivery for a platform now used across ~90% of Australia.`,
+				body: `Lead Full-stack Developer at iGoMoon, running code reviews and retros, sitting in on hiring, and training junior developers. Fractional CTO at National Auto Service for ${yearsIn("nas")} years, owning architecture, security and delivery end to end.`,
 			},
 			{
 				icon: "ph:sparkle-duotone",
@@ -65,7 +65,7 @@ export const definition: RoleDefinition = {
 		{
 			from: { label: `Fractional CTO at National Auto Service (${yearsIn("nas")} years)` },
 			to: "Owning architecture in production, not just shipping features",
-			note: "Drove tech strategy, security and delivery for an internal asset-management platform now used across ~90% of Australia.",
+			note: "Drove tech strategy, security and delivery for an internal asset-management platform.",
 		},
 		{
 			from: { label: "Designed and built a delta ingestion system at SAVR" },
