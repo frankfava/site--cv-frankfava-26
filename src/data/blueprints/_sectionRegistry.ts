@@ -10,7 +10,7 @@ export const capability: BlueprintComponent = {
 	mainMenuLabel: "Capability check",
 	eyebrow: "Capability",
 	icon: "ph:sliders-horizontal-duotone",
-	description: "Every role calls for something different, so rather than make you pick a title, set what you actually need.",
+	description: "I own the whole arc, and it stops at enterprise scale. Set what your role actually needs and the shape will show you where that lands.",
 	content: async () => import("@/components/blueprints/shared/Capability.astro"),
 };
 
@@ -20,7 +20,7 @@ export const trackRecord: BlueprintComponent = {
 	mainMenuLabel: "Track record",
 	eyebrow: "Track record",
 	icon: "ph:chart-line-up-duotone",
-	description: `${inWords(roleCount(), "Sentence")} roles across two continents, and ${inWords(careerYears())} years described by the shape of the work rather than the titles.`,
+	description: `${inWords(roleCount(), "Sentence")} roles across two continents and ${inWords(careerYears())} years. The titles change and the job underneath them does not.`,
 	content: async () => import("@/components/blueprints/shared/TrackRecord.astro"),
 };
 
@@ -30,24 +30,25 @@ export const stillRunning: BlueprintComponent = {
 	title: "The systems still running without me",
 	mainMenuLabel: "What's still running",
 	icon: "ph:hard-drives-duotone",
-	description: "I designed these, shipped them, and I'm still the one who gets called.",
+	description: "I read the problem, made the call, and shipped it. Years later I'm still the one who gets called.",
 	content: async () => import("@/components/blueprints/shared/StillRunning.astro"),
 };
 
 export const yourProblem: BlueprintComponent = {
 	id: "your-problem",
 	eyebrow: "What landed on my desk",
-	title: "Pick the one closest to your week",
+	title: "Six times, the same job",
 	mainMenuLabel: "Problems I've been handed",
 	icon: "ph:crosshair-duotone",
-	description: "Each is a real engagement, with the decision I made and what came of it.",
+	description:
+		"Each one is a business I did not know and a problem nobody had framed yet. Coaching is getting someone with a messy situation to a decision they'll act on, and that is the part I was doing before I wrote a line. Pick whichever is closest to your week.",
 	content: async () => import("@/components/blueprints/shared/Scenarios.astro"),
 };
 
 export const beforeWeTalk: BlueprintComponent = {
 	id: "before-we-talk",
 	eyebrow: "Before we talk",
-	title: "What could end this, and what only looks like it could",
+	title: "What looks like a dealbreaker, and what it actually is",
 	mainMenuLabel: "Before we talk",
 	icon: "ph:warning-diamond-duotone",
 	description: "The constraints, up front rather than in week three.",
@@ -57,8 +58,8 @@ export const beforeWeTalk: BlueprintComponent = {
 export const roleDossiers: BlueprintComponent = {
 	id: "role-dossiers",
 	eyebrow: "Forward this",
-	title: "Hiring for a specific role?",
-	description: "Each page show evidence for the role, and each has a one-page version you can forward.",
+	title: "The same claim, aimed at your role",
+	description: "Each page carries the evidence that bears on that role, and each has a one-page version you can forward.",
 	mainMenuLabel: "Role pages",
 	icon: "ph:paper-plane-tilt-duotone",
 	content: async () => import("@/components/blueprints/shared/RoleDossiers.astro"),
@@ -70,7 +71,7 @@ export const history: BlueprintComponent = {
 	title: `${inWords(roleCount(), "Sentence")} roles, two continents, one thread`,
 	mainMenuLabel: "The timeline",
 	icon: "ph:clock-countdown-fill",
-	description: "In full, most recent first. The short version of the same thing is the chart on the front page.",
+	description: "In full, most recent first. The chart above is the short version of the same thing.",
 	content: async () => import("@/components/blueprints/shared/History.astro"),
 };
 
@@ -116,10 +117,10 @@ export const certifications: BlueprintComponent = {
 export const languages: BlueprintComponent = {
 	id: "languages",
 	eyebrow: "Working language",
-	title: "English works, Swedish is basic",
+	title: "English is how I work best, and my Swedish is improving",
 	mainMenuLabel: "Language",
 	icon: "ph:translate-duotone",
-	description: "Worth stating plainly, because for some teams it is the whole answer.",
+	description: "Worth stating plainly, because for some teams it is the first question.",
 	content: async () => import("@/components/blueprints/shared/Languages.astro"),
 };
 
@@ -187,10 +188,10 @@ export const transferableSkills: BlueprintComponent = {
 export const projects: BlueprintComponent = {
 	id: "projects",
 	eyebrow: "Portfolio",
-	title: "Every project, and what it had to work around",
+	title: "What each one was handed, and what it produced",
 	mainMenuLabel: "Projects",
 	icon: "ph:desktop",
-	description: "Filter by the technology you care about. Each entry carries the context and what it produced.",
+	description: "The problem, the call I made and the outcome, where the project records them. Filter by technology if that is what you came for.",
 	content: async () => import("@/components/blueprints/shared/Projects.astro"),
 };
 
@@ -226,12 +227,12 @@ export const skills: BlueprintComponent = {
 export const fullRecord: BlueprintComponent = {
 	id: "full-record",
 	showInSearch: false,
-	title: "The full record, one page at a time",
-	mainMenuLabel: "More information",
+	title: "Beyond the horizon",
+	mainMenuLabel: "Beyond the horizon",
 	showInSidebar: false,
-	eyebrow: "Go deeper",
+	eyebrow: "The detail",
 	icon: "ph:books-duotone",
-	description: "Dive deeper into my work, my skills, my experience, and my certifications.",
+	description: "The record underneath all of it. Every project, every role, every skill, every credential.",
 	content: async () => import("@/components/blueprints/shared/FullRecord.astro"),
 };
 

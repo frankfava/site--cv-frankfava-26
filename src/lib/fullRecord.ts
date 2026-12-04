@@ -20,19 +20,10 @@ export async function destinations(): Promise<Destination[]> {
 
 	return [
 		{
-			eyebrow: `${skills.length} skills · ${SKILL_AREAS.length} areas`,
-			title: "Skills",
-			titleIcon: "ph:brackets-curly",
-			body: "What I can do in each area, where I've done it, and where it stops.",
-			link: {
-				href: "/skills",
-			},
-		},
-		{
 			eyebrow: `${projects.length} projects`,
 			title: "Work",
 			titleIcon: "ph:lego-duotone",
-			body: "Every project with the technologies, the constraints and what it produced.",
+			body: "What each project was handed, the call I made, and what it produced.",
 			link: {
 				href: "/work",
 			},
@@ -50,16 +41,25 @@ export async function destinations(): Promise<Destination[]> {
 			eyebrow: `${work._get().length} roles${careerStart ? ` · ${careerStart.getFullYear()} → Present` : ""}`,
 			title: "Experience",
 			titleIcon: "ph:calendar-star-duotone",
-			body: "The full timeline, every role, and the achievements attached to each of them.",
+			body: "Every role, most recent first, and the chart that reads the whole span a year at a time.",
 			link: {
 				href: "/experience",
+			},
+		},
+		{
+			eyebrow: `${skills.length} skills · ${SKILL_AREAS.length} areas`,
+			title: "Skills",
+			titleIcon: "ph:brackets-curly",
+			body: "What I can do in each area, where I've done it, and where it stops.",
+			link: {
+				href: "/skills",
 			},
 		},
 		{
 			eyebrow: "Temperament",
 			title: "About me",
 			titleIcon: "ph:fingerprint-simple-duotone",
-			body: "Who I am, how I behave under pressure, what I'm still learning, and what the personality tests make of me.",
+			body: "Who I am, how I behave under pressure, where my depth stops, and what the personality tests make of me.",
 			link: {
 				href: "/about",
 			},

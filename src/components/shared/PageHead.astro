@@ -10,6 +10,7 @@
 import Hero, { type Props as HeroProps } from "@/components/shared/Hero.astro";
 import type { Link } from "@/types";
 import { cn } from "@/utils/class";
+import PageLinks from "@/components/shared/PageLinks.astro";
 
 export interface Props extends HeroProps {
 	backLink?: Link;
@@ -29,6 +30,8 @@ const { title, description, backLink, class: className, ...hero } = Astro.props;
 	<slot name="eyebrow" slot="eyebrow" />
 	<slot name="heading" slot="heading" />
 	<slot name="lead" slot="lead" />
-	<slot slot="default" />
+	<slot slot="default">
+		<PageLinks />
+	</slot>
 	<slot name="actions" slot="actions" />
 </Hero>

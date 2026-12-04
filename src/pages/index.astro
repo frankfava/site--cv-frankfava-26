@@ -5,8 +5,7 @@ import { blueprints } from "@/data/blueprints";
 import { METADATA, ABOUT } from "site:config";
 import ParticleField from "@/components/shared/backgrounds/ParticleField.astro";
 import Orb from "@/components/shared/backgrounds/Orb.astro";
-import { codingYears, customerFacingYears, startYearOf, yearsIn } from "@/lib/spans";
-import { inWords } from "@/utils/number";
+import PageLinks from "@/components/shared/PageLinks.astro";
 
 const metadata = {
 	title: METADATA?.title?.default,
@@ -15,15 +14,7 @@ const metadata = {
 ---
 
 <IndexedLayout {...{ metadata, blueprint: blueprints.home, fullHeight: false }}>
-	<Hero
-		slot="hero"
-		class="dark"
-		facts={[
-			{ value: `${customerFacingYears()} yrs`, label: "with a customer in front of me" },
-			{ value: "160+", label: "projects sold and delivered" },
-			{ value: "EU / EEA", label: "work rights" },
-		]}
-	>
+	<Hero slot="hero" class="dark">
 		<Fragment slot="backgroundAnimation">
 			<ParticleField />
 			<Orb class="right-[-24%] hidden lg:block xl:right-[-16%]" />
@@ -32,16 +23,16 @@ const metadata = {
 			<div class="flex flex-col gap-1 lg:flex-row">
 				<span>{ABOUT.location?.city}</span>
 				<span class="mx-1 hidden lg:inline">|</span>
-				<span>{ABOUT.focuses.slice(0, 4).join(" · ")}</span>
+				<span>{ABOUT.focuses.slice(0, 2).join(" · ")}</span>
 			</div>
 		</Fragment>
 		<Fragment slot="heading">
 			I'm the person between the problem and <b>the system that fixes it.</b>
 		</Fragment>
 		<Fragment slot="lead">
-			{inWords(codingYears(), "Sentence")} years winning the work, designing it and building it. {inWords(customerFacingYears(), "Sentence")} years with a customer in front of me, and leading the
-			people who build the rest since {startYearOf("igomoon")}. {inWords(yearsIn("nas"), "Sentence")} years as one company's only technical voice, and <b>still the call when it breaks</b>. These
-			days the systems are agentic, and I run mine in production every day.
+			I win the work, scope it, design it, build it and run it. There was never a delivery team behind me to hand it to, so what I promised in a room is what I then had to make exist. Some of
+			those systems have been running for years and I'm <b>still the one called when they break</b>.
 		</Fragment>
+		<PageLinks />
 	</Hero>
 </IndexedLayout>

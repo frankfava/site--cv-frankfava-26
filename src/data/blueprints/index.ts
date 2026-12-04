@@ -21,14 +21,13 @@ import { inWords } from "@/utils/number";
 export const home = buildBlueprintEntry({
 	slug: "home",
 	title: "Frank Fava CV",
-	description: `The bridge between a problem and the system that fixes it. ${inWords(codingYears(), "Sentence")} years winning the work, designing it, building it, and still the call when it breaks.`,
+	description: `I win the work, scope it, design it, build it and run it. ${inWords(codingYears(), "Sentence")} years with no delivery team behind me, and still the one called when it breaks.`,
 	blueprint: {
-		capability: sections.capability,
-		trackRecord: sections.trackRecord,
+		yourProblem: sections.yourProblem,
+		stillRunning: sections.stillRunning,
 		roleDossiers: sections.roleDossiers,
 		beforeWeTalk: sections.beforeWeTalk,
 		fullRecord: sections.fullRecord,
-		yourProblem: sections.yourProblem,
 	} as const satisfies BlueprintComponentSchema,
 	path: "/",
 	config: {
@@ -40,7 +39,7 @@ export const home = buildBlueprintEntry({
 export const work = buildBlueprintEntry({
 	slug: "work",
 	title: "Work",
-	description: "Every project with the technologies, the constraints and what it produced.",
+	description: "What each project was handed, the call I made, and what it produced.",
 	blueprint: {
 		projects: sections.projects,
 		references: sections.references,
@@ -56,6 +55,7 @@ export const skills = buildBlueprintEntry({
 	title: "Skills",
 	description: "What I can do in each area, where I've done it, and where it stops.",
 	blueprint: {
+		capability: sections.capability,
 		...sections.skillAreas,
 		skills: sections.skills,
 		fullRecord: sections.fullRecord,
@@ -81,8 +81,9 @@ export const ai = buildBlueprintEntry({
 export const experience = buildBlueprintEntry({
 	slug: "experience",
 	title: "Experience",
-	description: "The full timeline, every role, and the achievements attached to each of them.",
+	description: "Every role, most recent first. The titles change and the job underneath them does not.",
 	blueprint: {
+		trackRecord: sections.trackRecord,
 		history: sections.history,
 		achievements: sections.achievements,
 		fullRecord: sections.fullRecord,
