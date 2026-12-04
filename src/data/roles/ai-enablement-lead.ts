@@ -43,7 +43,7 @@ export const definition: RoleDefinition = {
 			{
 				icon: "ph:robot-duotone",
 				title: "I run the AI I would be enabling",
-				body: "A self-hosted agentic system I operate every day as a real dependency: my own MCP server, custom agents and skills that take real actions unattended on a schedule. I am not demonstrating a tool I evaluated. I am describing the one I depend on, which is a different kind of credibility in front of engineers. I have also put it into a customer's platform: National Auto Service has run an MCP server in production since November 2026.",
+				body: "A self-hosted agentic system I operate every day as a real dependency: my own MCP server, custom agents and skills that take real actions unattended on a schedule. I am not demonstrating a tool I evaluated. I am describing the one I depend on, which is a different kind of credibility in front of engineers. I have also built one for a customer. National Auto Service has run its own MCP server in production since November 2026, read only and scoped per role.",
 			},
 			{
 				icon: "ph:shield-check-duotone",
