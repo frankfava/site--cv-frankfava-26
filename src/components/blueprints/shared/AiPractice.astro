@@ -46,15 +46,32 @@ const header: _ModuleHeader = {
 				</div>
 			)
 		}
+		<div>
+			<h3 class="mb-3 text-lg">And one I shipped for a client</h3>
+			<p>
+				National Auto Service has run an MCP server in production since November 2026. It gives the admin team analytics through an agent, read only, with permissions scoped per role. The CEO
+				can query across the whole company and run free-form SQL. The admin team cannot.
+			</p>
+		</div>
+
 		<QuestionCard title="How do you actually work with it?" icon="ph:git-branch-duotone" iconClass="text-blue-500">
 			<p class="mb-2">
-				Claude Code every day, with Cursor alongside it. I use it to argue out a design before any code exists, to document a codebase I have never seen, to stand up an MVP (see the "Create
-				MVP" tool below), and to write and refactor the code itself.
+				Claude Code every day, with Cursor alongside it. It writes code with me, not just around me. I use it to argue out a design before any code exists, to document a codebase I have never
+				seen, to stand up an MVP (see the "Create MVP" tool below), and to write and refactor the code itself.
 			</p>
-			<p>What it has not changed is who is accountable for the result. I still have to know whether the answer is right.</p>
+			<p class="mb-2">
+				The throughput comes from keeping each change small enough to hold in my head and running several at once through orchestrators. That is how one person gets a team's worth of work done
+				without becoming someone who cannot account for his own codebase.
+			</p>
+			<p>
+				So I verify behaviour rather than output, and I write more tests than I used to, because the code now arrives faster than my confidence in it. When it hallucinates it is usually short
+				of context, and the fix is the context rather than the tool. I write the constraints down where the model reads them.
+			</p>
 		</QuestionCard>
 		<QuestionCard title="Will it replace developers?" icon="ph:seal-question-duotone" iconClass="text-blue-500">
-			<p class="mb-2">No, but it moves the job. Less of the week goes on writing the code and more of it goes on deciding what should exist and directing the work.</p>
+			<p class="mb-2">
+				No, but it moves the job. The writing is faster, so more of the week goes on deciding what should exist, directing the work, and checking that what came back actually behaves.
+			</p>
 			<p>
 				That shift is the part I care about, and it is a people problem before it is a tooling one. Coaching was my first profession, so getting a team to actually take up a new way of working
 				is the thing I have most practice at. I do it first myself, then bring people with me.

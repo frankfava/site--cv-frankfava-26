@@ -45,7 +45,7 @@ export const CAPABILITIES = [
 		short: "Agentic AI",
 		sits: 85,
 		defaultNeed: 85,
-		evidence: 'A self-hosted "second brain" built using Claude, running scheduled agents, and supporting ongoing personal and work-related tasks.',
+		evidence: 'A self-hosted "second brain" running scheduled agents, plus an MCP server in a client\'s production platform since November 2026, scoped per role.',
 	},
 	{
 		id: "code",

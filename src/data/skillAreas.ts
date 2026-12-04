@@ -29,10 +29,11 @@ export const SKILL_AREAS = [
 		key: "ai",
 		label: "AI and agents",
 		icon: "ph:robot-duotone",
-		intro: "Agentic systems I build and run myself, in daily use since February 2026.",
+		intro: "Agentic systems I build and run myself, in daily use since February 2026, and now in a client's production platform.",
 		proof: [
 			{ project: "frankenverse-agentic-system", line: "A self-hosted MCP server and a library of Claude Code skills and sub-agents that run unattended on a schedule." },
 			{ project: "ai-skill-create-mvp", line: "My delivery method packaged as a Claude Code skill anyone can run, resumable across sessions." },
+			{ project: "nas", line: "An MCP server in production since November 2026, giving the admin team analytics through an agent with permissions scoped per role." },
 		],
 		limits: "Everything here dates from 2026. It is application work: agents, tools, prompts and context, not model training.",
 	},
