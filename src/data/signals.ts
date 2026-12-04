@@ -1,6 +1,6 @@
 /** What ends a conversation, and what has an answer. */
 import type { _Card } from "@/types";
-import { careerYears, codingStart, roleCount, startYearOf, yearsIn } from "@/lib/spans";
+import { careerYears, codingStart, nasClientStart, nasClientYears, roleCount, startYearOf, yearsIn } from "@/lib/spans";
 import { inWords } from "@/utils/number";
 
 export interface Signal extends _Card {
@@ -12,9 +12,11 @@ export interface Signal extends _Card {
 export async function signals(): Promise<Signal[]> {
 	return [
 		{
-			ends: true,
-			title: "The working language has to be English",
-			body: "My Swedish is basic. I understand a fair amount; pronunciation has always been the struggle. If your team works in Swedish, I'm not your candidate.",
+			ends: false,
+			title: "I work best when the working language is English",
+			body: "My Swedish is basic. I can understand a fair amount.",
+			turnLead: "It has not blocked me before.",
+			turn: "I have worked at companies where Swedish was the company language. English is obviously the easiest for me, and I am still improving the Swedish.",
 		},
 		{
 			ends: true,
@@ -34,7 +36,7 @@ export async function signals(): Promise<Signal[]> {
 			title: "No university degree",
 			body: "I don't have one.",
 			turnLead: "And it hasn't been the gate.",
-			turn: `${inWords(careerYears(), "Sentence")} years and ${inWords(roleCount())} roles hired on evidence, including a regulated fintech and a part-time CTO seat. The work is the qualification, and it's all on this site.`,
+			turn: `${inWords(careerYears(), "Sentence")} years and ${inWords(roleCount())} roles hired on evidence, including a regulated fintech and a fractional CTO seat. The work is the qualification, and it's all on this site.`,
 		},
 		{
 			ends: false,
@@ -52,10 +54,10 @@ export async function signals(): Promise<Signal[]> {
 		},
 		{
 			ends: false,
-			title: "My CTO title is part-time, at a small company",
+			title: "My CTO title is fractional, at a small company",
 			body: "It runs on a retainer, not a full-time seat at scale.",
-			turnLead: `${inWords(yearsIn("nas"), "Sentence")} years, sole technical voice, still the call when it breaks.`,
-			turn: "Accountability and duration are the proof here, not headcount.",
+			turnLead: `${inWords(nasClientYears(), "Sentence")} years with the same company, and still the one called when it breaks.`,
+			turn: `I have worked with them since ${nasClientStart()}, and held the CTO seat as their only technical voice for the last ${inWords(yearsIn("nas"))}. Accountability and duration are the proof here, rather than headcount.`,
 		},
 	].map((signal) => ({ ...signal, eyebrow: signal.ends ? "Ends it" : "Answered" }));
 }

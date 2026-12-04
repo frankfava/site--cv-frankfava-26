@@ -39,17 +39,33 @@ export function careerStart(): Date {
 	return new Date(Math.min(...[...startDates.values()].map(Number)));
 }
 
-/** The working life. Longer than the paid software work, shorter than the coding. */
+/** The working life. Starts with the traineeship, the same year the coding does. */
 export function careerYears(): number {
 	return fullYearsBetween(careerStart());
+}
+
+/**
+ * Working with National Auto Service began six years before the CTO seat did.
+ * The role's own span lives on the work history; this is the relationship.
+ */
+const NAS_CLIENT_SINCE = new Date("2016-01-01T00:00:00.000Z");
+
+/** Whole years as National Auto Service's developer, then their fractional CTO. */
+export function nasClientYears(): number {
+	return fullYearsBetween(NAS_CLIENT_SINCE);
+}
+
+/** The year the relationship started, for copy that names it instead of counting. */
+export function nasClientStart(): number {
+	return NAS_CLIENT_SINCE.getUTCFullYear();
 }
 
 /** The first role paid for writing code. The career starts earlier, in coaching. */
 const CODING_START_ID: WorkHistoryId = "flic-sites";
 
-/** Where the coding starts, as a hobby, nine years before anyone paid for it. */
+/** Where the coding starts, as a hobby, six years before anyone paid for it. */
 export function hobbyCodingStart(): Date {
-	return new Date("2005-01-01T00:00:00.000Z");
+	return new Date("2008-01-01T00:00:00.000Z");
 }
 
 /** Where the paid software work starts, for copy that names the year. */
