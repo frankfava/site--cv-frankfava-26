@@ -57,11 +57,11 @@ const projects: Project[] = allProjects
 const skills = new SkillsManager(allSkills).sort("proficiency", true)._restructure();
 
 /** Only what the filtering needs: the rows themselves are already in the markup. */
-const projectData = projects.map(({ id, title: name, summary, highlights, skills: used }) => ({
+const projectData = projects.map(({ id, title: name, summary, highlights, caseStudy, skills: used }) => ({
 	id,
 	title: name,
 	summary,
-	highlights: highlights ?? [],
+	highlights: [...(highlights ?? []), ...(caseStudy ? [caseStudy.problem, caseStudy.solution, caseStudy.outcome] : [])],
 	skills: used.map(({ id: skillId, label }) => ({ id: skillId, label })),
 }));
 const skillData = skills.map(({ id, label }) => ({ id, label }));
@@ -166,9 +166,9 @@ const skillData = skills.map(({ id, label }) => ({ id, label }));
 		<div id="project-display" class="w-full xl:w-3/4">
 			<div class="grid auto-rows-min gap-3">
 				{
-					projects.map(({ id, title: name, type, showLink, summary, demoUrl, repoUrl, startDate, duration, skills: used, highlights }) => (
+					projects.map(({ id, title: name, type, showLink, summary, demoUrl, repoUrl, startDate, duration, skills: used, highlights, caseStudy }) => (
 						<ProjectCard
-							{...{ id, title: name, summary, type, startDate, duration, demoUrl, repoUrl, highlights, showLink, skills: used, pills }}
+							{...{ id, title: name, summary, type, startDate, duration, demoUrl, repoUrl, highlights, caseStudy, showLink, skills: used, pills }}
 							x-data="projectRow"
 							data-id={id}
 							x-show="shown"
