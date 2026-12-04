@@ -1,6 +1,6 @@
 ---
 draft: false
-featured: true
+featured: false
 tags: ["ai-tool"]
 order: 50
 title: "Lovable Output Analyser"

@@ -6,6 +6,12 @@ title: "Frankenverse: A Self-Hosted Agentic System"
 type: 'Personal Project'
 summary: "A production agentic system I built and run every day. My own knowledge base wired to Claude through a self-hosted MCP server, with custom skills and workflows that do the everyday work and run unattended on a schedule."
 startDate: "Feb 2026"
+caseStudy:
+    audience: open-source
+    problem: Almost everyone has run an agent. Almost nobody has run one unattended for months, and that gap is where the engineering is.
+    solution: My own knowledge base wired to Claude through a self-hosted MCP server, with skills and workflows that hold state across sessions and run on a schedule.
+    build: Built and operated it myself. Explicit tool scopes, guardrails, per-task model selection, version-controlled agent definitions, and a VPS I administer.
+    outcome: Running daily since February 2026 as a real dependency rather than a demo. When a scheduled run collided with sync and split twelve files, I found it and fixed it.
 duration: null
 highlights: [
 	"Self-hosted an MCP (Model Context Protocol) server on my own VPS - encrypted at rest, reachable remotely over HTTPS and WebDAV - so agents can read and write a live knowledge base from anywhere.",

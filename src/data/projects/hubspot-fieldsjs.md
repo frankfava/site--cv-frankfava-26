@@ -1,6 +1,6 @@
 ---
 draft: false
-featured: true
+featured: false
 order: 5
 title: "HubSpot FieldsJS"
 icon: ph:package-duotone
@@ -32,7 +32,7 @@ skills: [
 	"API"
 ]
 stillRunning:
-    ownership: mine
+    ownership: handed-over
     live: true
     status: "Live · adopted upstream"
     figure: "Vendor"
